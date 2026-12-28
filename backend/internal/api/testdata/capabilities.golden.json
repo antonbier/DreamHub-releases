@@ -1,0 +1,282 @@
+[
+  {
+    "id": "app.crash_loop",
+    "kind": "event",
+    "hub": "apps",
+    "perm": "system"
+  },
+  {
+    "id": "app.upgradable",
+    "kind": "event",
+    "hub": "apps",
+    "perm": "system"
+  },
+  {
+    "id": "disk.free",
+    "kind": "read",
+    "hub": "media",
+    "perm": "watch"
+  },
+  {
+    "id": "disk.low",
+    "kind": "event",
+    "hub": "media",
+    "perm": "watch"
+  },
+  {
+    "id": "dreamhub.update_available",
+    "kind": "event",
+    "hub": "device",
+    "perm": "system"
+  },
+  {
+    "id": "extension.describe",
+    "kind": "read",
+    "hub": "extensions",
+    "perm": "extensions.manage"
+  },
+  {
+    "id": "extension.dry_run",
+    "kind": "read",
+    "hub": "extensions",
+    "perm": "extensions.manage",
+    "sensitive": true
+  },
+  {
+    "id": "extension.list",
+    "kind": "read",
+    "hub": "extensions",
+    "perm": "extensions.manage"
+  },
+  {
+    "id": "extension.propose",
+    "kind": "plan",
+    "hub": "extensions",
+    "perm": "extensions.manage"
+  },
+  {
+    "id": "extension.validate",
+    "kind": "read",
+    "hub": "extensions",
+    "perm": "extensions.manage"
+  },
+  {
+    "id": "guide.search",
+    "kind": "read",
+    "hub": "guide",
+    "perm": "watch"
+  },
+  {
+    "id": "guide.similar",
+    "kind": "read",
+    "hub": "guide",
+    "perm": "watch"
+  },
+  {
+    "id": "hub.status",
+    "kind": "read",
+    "hub": "core",
+    "perm": "watch"
+  },
+  {
+    "id": "iptv.channels.review",
+    "kind": "plan",
+    "hub": "netcast",
+    "perm": "channels.manage"
+  },
+  {
+    "id": "library.continue",
+    "kind": "read",
+    "hub": "library",
+    "perm": "watch",
+    "sensitive": true
+  },
+  {
+    "id": "library.request",
+    "kind": "plan",
+    "hub": "library",
+    "perm": "library.request"
+  },
+  {
+    "id": "library.request_available",
+    "kind": "event",
+    "hub": "library",
+    "perm": "watch"
+  },
+  {
+    "id": "library.request_declined",
+    "kind": "event",
+    "hub": "library",
+    "perm": "watch"
+  },
+  {
+    "id": "library.requests",
+    "kind": "read",
+    "hub": "library",
+    "perm": "watch"
+  },
+  {
+    "id": "library.search",
+    "kind": "read",
+    "hub": "library",
+    "perm": "watch"
+  },
+  {
+    "id": "media.ads_found",
+    "kind": "event",
+    "hub": "media",
+    "perm": "watch"
+  },
+  {
+    "id": "package.upgradable",
+    "kind": "event",
+    "hub": "device",
+    "perm": "system"
+  },
+  {
+    "id": "recording.finished",
+    "kind": "event",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "recording.started",
+    "kind": "event",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "recordings.continue",
+    "kind": "read",
+    "hub": "media",
+    "perm": "watch",
+    "sensitive": true
+  },
+  {
+    "id": "recordings.mark_ads",
+    "kind": "plan",
+    "hub": "media",
+    "perm": "recordings.manage"
+  },
+  {
+    "id": "recordings.move",
+    "kind": "plan",
+    "hub": "media",
+    "perm": "recordings.manage"
+  },
+  {
+    "id": "recordings.rename",
+    "kind": "plan",
+    "hub": "media",
+    "perm": "recordings.manage"
+  },
+  {
+    "id": "recordings.search",
+    "kind": "read",
+    "hub": "media",
+    "perm": "watch"
+  },
+  {
+    "id": "recordings.trash",
+    "kind": "plan",
+    "hub": "media",
+    "perm": "recordings.manage"
+  },
+  {
+    "id": "series.list",
+    "kind": "read",
+    "hub": "series",
+    "perm": "watch"
+  },
+  {
+    "id": "series.missing_airing",
+    "kind": "event",
+    "hub": "series",
+    "perm": "watch"
+  },
+  {
+    "id": "service.failed",
+    "kind": "event",
+    "hub": "device",
+    "perm": "system"
+  },
+  {
+    "id": "service.recovered",
+    "kind": "event",
+    "hub": "device",
+    "perm": "system"
+  },
+  {
+    "id": "settings.read",
+    "kind": "read",
+    "hub": "core",
+    "perm": "watch",
+    "sensitive": true
+  },
+  {
+    "id": "timer.change",
+    "kind": "plan",
+    "hub": "timer",
+    "perm": "timers.plan"
+  },
+  {
+    "id": "timer.conflict",
+    "kind": "event",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "timer.create",
+    "kind": "plan",
+    "hub": "timer",
+    "perm": "timers.plan"
+  },
+  {
+    "id": "timer.delete",
+    "kind": "plan",
+    "hub": "timer",
+    "perm": "timers.plan"
+  },
+  {
+    "id": "timer.set_enabled",
+    "kind": "plan",
+    "hub": "timer",
+    "perm": "timers.plan"
+  },
+  {
+    "id": "timers.conflicts",
+    "kind": "read",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "timers.list",
+    "kind": "read",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "timers.next",
+    "kind": "read",
+    "hub": "timer",
+    "perm": "watch"
+  },
+  {
+    "id": "updates.applied",
+    "kind": "event",
+    "hub": "apps",
+    "perm": "system"
+  },
+  {
+    "id": "updates.failed",
+    "kind": "event",
+    "hub": "apps",
+    "perm": "system"
+  },
+  {
+    "id": "updates.rolled_back",
+    "kind": "event",
+    "hub": "apps",
+    "perm": "system"
+  }
+]

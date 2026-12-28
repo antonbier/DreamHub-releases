@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Start page B as the mock (docs/design/tv-mock-2.html, board 3): the big continue card left (rounded, with its poster), the tiles right,
+     the row New (board block) below. The hero's white ring shows the cursor; the tiles are the pool chips_st (blocks/chips.py). Sizes from blocks/layout.py. -->
+<block name="start">
+  <widget name="hero_focus" position="$START_HERO_FOCUS_X,$START_HERO_FOCUS_Y" size="$START_HERO_FOCUS_W,$START_HERO_FOCUS_H" backgroundColor="$COL_WHITE" cornerRadius="$START_HERO_FOCUS_RADIUS" zPosition="-2"/>
+  <widget name="hero_box" position="$MARGIN,$HERO_Y" size="$HERO_W,$HERO_H" backgroundColor="$COL_HERO" cornerRadius="$START_HERO_BOX_RADIUS" zPosition="-1"/>
+  <widget name="hero_pic" position="$HERO_PIC_X,$HERO_PIC_Y" size="$HERO_PIC_W,$HERO_PIC_H" scale="1" alphatest="blend" zPosition="1"/>
+  <widget name="hero_src" position="$HERO_TEXT_X,$HERO_SRC_Y" size="$HERO_SRC_W,$HERO_SRC_H" font="Regular;$TEXT_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_HERO" transparent="1" zPosition="2"/>
+  <widget name="hero_keys" position="$HERO_NAV_X,$HERO_KEYS_Y" size="$HERO_NAV_W,$HERO_KEYS_H" font="Regular;$TEXT_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_HERO" transparent="1" zPosition="2"/>
+  <widget name="hero_navpic" position="$HERO_NAV_X,$HERO_NAV_Y" size="$HERO_NAV_W,$HERO_NAV_H" alphatest="blend" zPosition="2"/>
+  <widget name="hero_sub" position="$HERO_TEXT_X,$HERO_TEXT_Y" size="$HERO_TEXT_W,$START_HERO_SUB_H" font="Regular;$TEXT_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_HERO" transparent="1" zPosition="2"/>
+  <widget name="hero_title" position="$HERO_TEXT_X,$HERO_TITLE_Y" size="$HERO_TEXT_W,$START_HERO_TITLE_H" font="Bold;$START_HERO_TITLE_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_HERO" transparent="1" zPosition="2"/>
+  <widget name="hero_play" position="$HERO_TEXT_X,$HERO_BTN_Y" size="$HERO_BTN_W,$HERO_BTN_H" font="Bold;$START_HERO_PLAY_FONT" halign="center" valign="center" foregroundColor="$COL_BLACK_TEXT" backgroundColor="$COL_WHITE" cornerRadius="$START_HERO_PLAY_RADIUS" zPosition="2"/>
+  <widget name="hero_open" position="$HERO_OPEN_X,$HERO_BTN_Y" size="$HERO_BTN_W,$HERO_BTN_H" font="Regular;$START_HERO_OPEN_FONT" halign="center" valign="center" foregroundColor="$COL_WHITE" backgroundColor="$COL_BUTTON2" cornerRadius="$START_HERO_OPEN_RADIUS" zPosition="2"/>
+</block>

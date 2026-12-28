@@ -1,0 +1,43 @@
+DreamHub
+Copyright (C) 2026 antonbier (https://github.com/antonbier)
+
+DreamHub is free software: you can redistribute it and modify it under the
+terms of the GNU General Public License, version 3 (GPL-3.0-only; see the file
+LICENSE, the unmodified text of the license). This file is the copyright notice
+of the work as a whole: files that carry no notice of their own are covered by
+it. Code and data of other projects keep their own licenses (THIRD_PARTY.md).
+
+Additional terms under section 7 of the GNU GPL v3
+--------------------------------------------------
+The copyright holder adds these terms under section 7(b) (attribution) and
+7(c) (marking of modified versions). If you distribute DreamHub or a work based
+on it, you must:
+
+  * keep this NOTICE and the copyright and license notices that stand in the
+    individual files, and
+  * say in your documentation and, where the program has an "About" screen, in
+    that screen that the work is based on DreamHub by antonbier, with a link to
+    the original project: https://github.com/antonbier/DreamHub-releases
+
+Modified versions must be marked as such, so that nobody takes them for the
+original.
+
+Which releases this covers
+--------------------------
+The first release under these terms is 0.15.0. Releases up to and including
+0.13.1 were made available under the Creative Commons Attribution-NonCommercial-
+ShareAlike 3.0 license (with a rider about Dream Property hardware) and stay
+under it for whoever received them under it.
+
+Names and independence
+----------------------
+DreamHub is an independent project. It is not made by, affiliated with or
+endorsed by Dream Multimedia / Dream Property, VU+, Plex, Emby, Jellyfin,
+Sonoff / eWeLink or any other company whose product it works with; their names
+belong to their owners and are used only to say what DreamHub works with.
+
+Third-party software
+--------------------
+THIRD_PARTY.md lists the libraries and data DreamHub uses and their licenses;
+THIRD_PARTY_LICENSES.txt holds the license texts and copyright notices of the
+libraries that are part of the packages.

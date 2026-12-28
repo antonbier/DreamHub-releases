@@ -1,0 +1,131 @@
+{
+  "manifest": 1,
+  "id": "weather",
+  "name": "Wetter",
+  "description": "Das Wetter von heute von Open-Meteo (ohne Konto, ohne Schlüssel) auf dem TV und als Startkachel. Vor dem Import latitude und longitude in der Adresse der Quelle auf deinen Ort setzen (Beispiel: Frankfurt). Wetterdaten von Open-Meteo.com, CC BY 4.0.",
+  "hosts": [
+    "api.open-meteo.com"
+  ],
+  "internet": true,
+  "sources": [
+    {
+      "id": "w",
+      "http": {
+        "method": "GET",
+        "url": "https://api.open-meteo.com/v1/forecast?latitude=50.11&longitude=8.68&current=temperature_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=2"
+      },
+      "every": 1800,
+      "pick": {
+        "now": "$.current.temperature_2m",
+        "feels": "$.current.apparent_temperature",
+        "wind": "$.current.wind_speed_10m",
+        "max_today": "$.daily.temperature_2m_max[0]",
+        "min_today": "$.daily.temperature_2m_min[0]",
+        "rain_today": "$.daily.precipitation_probability_max[0]",
+        "max_tomorrow": "$.daily.temperature_2m_max[1]"
+      }
+    }
+  ],
+  "widgets": [
+    {
+      "type": "value",
+      "label": "Jetzt",
+      "source": "w.now",
+      "unit": "°C",
+      "tile": true,
+      "section": "Jetzt"
+    },
+    {
+      "type": "value",
+      "label": "Gefühlt",
+      "source": "w.feels",
+      "unit": "°C",
+      "section": "Jetzt"
+    },
+    {
+      "type": "value",
+      "label": "Wind",
+      "source": "w.wind",
+      "unit": "km/h",
+      "section": "Jetzt"
+    },
+    {
+      "type": "value",
+      "label": "Heute höchstens",
+      "source": "w.max_today",
+      "unit": "°C",
+      "section": "Heute und morgen"
+    },
+    {
+      "type": "value",
+      "label": "Heute mindestens",
+      "source": "w.min_today",
+      "unit": "°C",
+      "section": "Heute und morgen"
+    },
+    {
+      "type": "value",
+      "label": "Regen heute",
+      "source": "w.rain_today",
+      "unit": "%",
+      "section": "Heute und morgen"
+    },
+    {
+      "type": "value",
+      "label": "Morgen höchstens",
+      "source": "w.max_tomorrow",
+      "unit": "°C",
+      "section": "Heute und morgen"
+    },
+    {
+      "type": "text",
+      "text": "Wetterdaten von Open-Meteo.com (CC BY 4.0)"
+    }
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "tv": {
+    "title": {
+      "en": "Weather",
+      "de": "Wetter",
+      "it": "Meteo"
+    },
+    "icon": "sun",
+    "block": "values",
+    "source": "w",
+    "start": true,
+    "measures": [
+      {
+        "label": "Jetzt",
+        "source": "w.now",
+        "unit": "°C"
+      },
+      {
+        "label": "Gefühlt",
+        "source": "w.feels",
+        "unit": "°C"
+      },
+      {
+        "label": "Heute höchstens",
+        "source": "w.max_today",
+        "unit": "°C"
+      },
+      {
+        "label": "Heute mindestens",
+        "source": "w.min_today",
+        "unit": "°C"
+      },
+      {
+        "label": "Regen heute",
+        "source": "w.rain_today",
+        "unit": "%"
+      },
+      {
+        "label": "Morgen höchstens",
+        "source": "w.max_tomorrow",
+        "unit": "°C"
+      }
+    ]
+  }
+}

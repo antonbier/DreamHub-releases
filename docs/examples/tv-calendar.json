@@ -1,0 +1,22 @@
+{
+  "manifest": 1,
+  "id": "family-calendar",
+  "name": "Family calendar",
+  "description": "Shows a shared calendar feed (ICS) as a month page on the TV.",
+  "hosts": ["calendar.example.com"],
+  "internet": true,
+  "sources": [
+    {
+      "id": "cal",
+      "format": "ics",
+      "http": {"url": "https://calendar.example.com/family.ics"},
+      "every": 900
+    }
+  ],
+  "tv": {
+    "title": {"en": "Calendar", "de": "Kalender", "it": "Calendario"},
+    "icon": "calendar",
+    "block": "month",
+    "source": "cal"
+  }
+}

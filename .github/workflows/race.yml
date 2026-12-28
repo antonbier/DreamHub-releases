@@ -1,0 +1,39 @@
+name: Race detector (api and hubs)
+
+# The hubs package's tests with -race took 10 minutes on GitHub's two cores
+# (measured), the api package's about ten on four cores and more on two (not
+# measured): too many of the free minutes for every push
+# (ci-backend.yml runs them without it). Here: once a week, and only when the
+# backend changed in the last eight days; on demand from the Actions tab (that
+# always runs).
+
+on:
+  schedule:
+    - cron: "17 2 * * 0"
+  workflow_dispatch:
+
+jobs:
+  api:
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Did the backend change this week?
+        id: changed
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -n "$(git log --since='8 days ago' --oneline -- backend | head -1)" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "No backend change in the last eight days: nothing to test."
+          fi
+      - uses: actions/setup-go@v7
+        if: steps.changed.outputs.run == 'true'
+        with:
+          go-version: "1.27"
+      - name: Test the api and hubs packages with the race detector
+        if: steps.changed.outputs.run == 'true'
+        working-directory: backend
+        run: go test -race -timeout 70m ./internal/api/ ./internal/hubs/

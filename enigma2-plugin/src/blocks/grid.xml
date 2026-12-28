@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="grid">
+  <widget name="preview_title" position="$GRID_PREVIEW_TITLE_X,$GRID_PREVIEW_TITLE_Y" size="$GRID_PREVIEW_TITLE_W,$GRID_PREVIEW_TITLE_H" font="Bold;$GRID_PREVIEW_TITLE_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget name="preview_facts" position="$GRID_PREVIEW_FACTS_X,$GRID_PREVIEW_FACTS_Y" size="$GRID_PREVIEW_FACTS_W,$GRID_PREVIEW_FACTS_H" font="Regular;$GRID_PREVIEW_FACTS_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+  <widget name="preview_star" position="$GRID_PREVIEW_STAR_X,$GRID_PREVIEW_STAR_Y" size="$STAR_SIZE,$STAR_SIZE" alphatest="blend"/>
+  <widget name="preview_rating" position="$GRID_PREVIEW_RATING_X,$GRID_PREVIEW_TITLE_Y" size="$GRID_PREVIEW_RATING_W,$GRID_PREVIEW_TITLE_H" font="Bold;$GRID_PREVIEW_RATING_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget source="grid" render="Listbox" position="$GRID_GRID_X,$GRID_GRID_Y" size="$GRID_GRID_W,$GRID_GRID_H" mode="grid" margin="$GRID_GRID_MARGIN_X,0" scrollbarMode="showNever" transparent="1" selectionPixmap="$PLUGIN_DIR/ring_grid.png">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($GRID_GRID_E1_POS_X, $GRID_GRID_E1_POS_Y), size=($GRID_GRID_E1_SIZE_W, $GRID_GRID_E1_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER|RT_WRAP, text=4, color=$COLX_WHITE, backcolor=$COLX_TILE),
+      MultiContentEntryPixmapAlphaTest(pos=($GRID_GRID_E1_POS_X, $GRID_GRID_E1_POS_Y), size=($GRID_GRID_E1_SIZE_W, $GRID_GRID_E1_SIZE_H), png=1),
+      MultiContentEntryText(pos=($GRID_GRID_E2_POS_X, $GRID_GRID_E2_POS_Y), size=($GRID_GRID_E2_SIZE_W, $GRID_GRID_E2_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_TOP|RT_WRAP, text=0),
+      MultiContentEntryText(pos=($GRID_GRID_E3_POS_X, $GRID_GRID_E3_POS_Y), size=($GRID_GRID_E3_SIZE_W, $GRID_GRID_E3_SIZE_H), font=1, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=3, color=$COLX_WHITE, backcolor=$COLX_TILE)
+      ],
+     "fonts": [gFont("Regular", $GRID_GRID_FONT1), gFont("Bold", $GRID_GRID_FONT2)], "itemWidth": $GRID_GRID_ITEM_W, "itemHeight": $GRID_GRID_ITEM_H}
+    </convert>
+  </widget>
+  <widget source="textlist" render="Listbox" position="$GRID_TEXTLIST_X,$GRID_TEXTLIST_Y" size="$GRID_TEXTLIST_W,$GRID_TEXTLIST_H" scrollbarMode="showOnDemand" transparent="1">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($GRID_TEXTLIST_E1_POS_X, 0), size=($GRID_TEXTLIST_E1_SIZE_W, $GRID_TEXTLIST_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+      MultiContentEntryText(pos=($GRID_TEXTLIST_E2_POS_X, 0), size=($GRID_TEXTLIST_E2_SIZE_W, $GRID_TEXTLIST_E2_SIZE_H), font=0, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=1, color=$COLX_HEADING)
+      ],
+     "fonts": [gFont("Regular", $GRID_TEXTLIST_FONT1)], "itemHeight": $GRID_TEXTLIST_ITEM_H}
+    </convert>
+  </widget>
+</block>

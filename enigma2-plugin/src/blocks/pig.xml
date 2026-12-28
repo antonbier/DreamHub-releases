@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The picture of what plays, in a window under the side text (the other boxes' live list). -->
+<block name="pig">
+  <widget source="session.VideoPicture" render="Pig" position="$PIG_SESSION_VIDEOPICTURE_X,$PIG_SESSION_VIDEOPICTURE_Y" size="$PIG_SESSION_VIDEOPICTURE_W,$PIG_SESSION_VIDEOPICTURE_H" backgroundColor="transparent" zPosition="1"/>
+  <widget name="pig_cover" position="$PIG_PIG_COVER_X,$PIG_PIG_COVER_Y" size="$PIG_PIG_COVER_W,$PIG_PIG_COVER_H" backgroundColor="$COL_PANEL" zPosition="2"/>
+</block>

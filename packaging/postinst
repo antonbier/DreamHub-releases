@@ -1,0 +1,180 @@
+#!/bin/sh
+# postinst runs after files are unpacked (dpkg convention: "configure").
+# PRINCIPLES.md: nothing happens silently — every step here is either
+# something the user already asked for by installing this package, or
+# something safe to redo (systemctl daemon-reload, enable).
+set -e
+
+# /data is the box's own persistent partition (PRINCIPLES.md, "Data
+# storage: one SQLite file, on /data") — the binary itself also creates
+# this with umask 077 at startup, but doing it here too means the very
+# first `systemctl start` below doesn't race an empty directory.
+mkdir -p /data/dreamhub
+chmod 700 /data/dreamhub
+
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload || true
+    systemctl enable dreamhub.service || true
+    systemctl restart dreamhub.service || true
+    sleep 2
+    if ! systemctl is-active --quiet dreamhub.service; then
+        echo "dreamhub: the service did not start. Most likely its port is taken by another program."
+        echo "dreamhub: see 'journalctl -u dreamhub -n 20'; set a free port with"
+        echo "dreamhub:   echo 'DREAMHUB_LISTEN_ADDR=:<port>' > /etc/default/dreamhub && systemctl restart dreamhub"
+    fi
+    # Docker set up from the Apps tab: pick up a new helper binary. Never
+    # restarts dockerd itself (the apps keep running).
+    if systemctl is-enabled --quiet dreamhub-dockerd-helper.service 2>/dev/null; then
+        systemctl restart dreamhub-dockerd-helper.service || true
+    fi
+    # Extensions are BoundTo dreamhub.service: restarting it above stopped
+    # them (found on the box on 2026-10-16, eWeLink stayed dead after an
+    # update). Start the enabled ones again; they register with DreamHub.
+    for unit in $(systemctl list-unit-files 'dreamhub-ext-*.service' --no-legend 2>/dev/null | awk '{print $1}'); do
+        if systemctl is-enabled --quiet "$unit" 2>/dev/null; then
+            systemctl start "$unit" || true
+        fi
+    done
+fi
+
+# ffmpeg is wanted (finding ads, file details) but not required: a box can have it as a plain binary that dpkg does not know
+# as a package, and a hard dependency then stopped the whole install. Say so instead of failing.
+if ! command -v ffmpeg >/dev/null 2>&1; then
+    echo "dreamhub: no ffmpeg found on this box. DreamHub runs without it; finding ads and some file details need it"
+    echo "dreamhub: (apt-get install ffmpeg, if your image has it in its feeds)."
+fi
+
+# The DreamHub package feed (GitHub Pages): updates come through apt, and
+# Settings → System → About DreamHub installs them (PRINCIPLES.md, "Ship
+# updates the platform's own way"). Added once and said so: a feed set up by
+# hand (any list naming DreamHub-releases, also a switched-off one) is left
+# alone, and once added it is never added again — someone who removed it keeps
+# it removed (the mark next to DreamHub's data). No apt-get update here: the
+# install must not depend on the internet.
+FEED_MARK=/data/dreamhub/.feed-added
+if [ ! -e "$FEED_MARK" ]; then
+    ARCH=$(dpkg --print-architecture 2>/dev/null || true)
+    case "$ARCH" in
+        arm64|armhf)
+            if ! grep -qs 'DreamHub-releases/apt' /etc/apt/sources.list.d/*.list /etc/apt/sources.list.d/*.list.off /etc/apt/sources.list; then
+                echo "deb [trusted=yes] https://antonbier.github.io/DreamHub-releases/apt/$ARCH ./" > /etc/apt/sources.list.d/dreamhub-feed.list
+                echo "dreamhub: added the DreamHub package feed (/etc/apt/sources.list.d/dreamhub-feed.list); new versions appear under Settings → System → About DreamHub."
+            fi
+            : > "$FEED_MARK"
+            ;;
+    esac
+fi
+
+# The mDNS advertisement follows the port in /etc/default/dreamhub, and goes
+# back to the default when that override is gone.
+PORT=$(sed -n 's/^DREAMHUB_LISTEN_ADDR=.*:\([0-9][0-9]*\)$/\1/p' /etc/default/dreamhub 2>/dev/null | tail -n 1)
+PORT=${PORT:-8765}
+if [ -f /etc/avahi/services/dreamhub.service ]; then
+    sed -i "s|<port>[0-9]*</port>|<port>$PORT</port>|" /etc/avahi/services/dreamhub.service
+fi
+
+if command -v systemctl >/dev/null 2>&1 && systemctl is-active --quiet avahi-daemon 2>/dev/null; then
+    systemctl reload avahi-daemon || true
+fi
+
+# The Enigma2 plugin only takes effect after enigma2 re-scans its plugin
+# list, which happens on GUI startup. enigma2 is never restarted from here
+# (PRINCIPLES.md, "Preview and confirm"): someone may be watching TV or a
+# recording may be about to start, and a package script cannot ask. The
+# message only says what to do. A checksum of the installed plugin files is
+# kept next to DreamHub's data so the note appears only when the plugin
+# actually changed.
+PLUGIN_DIR=/usr/lib/enigma2/python/Plugins/Extensions/DreamHub
+SUM_FILE=/data/dreamhub/.plugin.sum
+# enigma2 compiles a module to .pyo on its first import, which stalls the GUI
+# for 2 to 3 s the first time each TV page opens (measured on the One, D1).
+# Compile once here instead; a failure only costs that first-use delay.
+if [ -d "$PLUGIN_DIR" ] && command -v python >/dev/null 2>&1; then
+    python -O -m compileall -q "$PLUGIN_DIR" >/dev/null 2>&1 || true
+fi
+NEW_SUM=$(find "$PLUGIN_DIR" -type f ! -name '*.pyc' ! -name '*.pyo' -exec md5sum {} + 2>/dev/null | sort | md5sum | cut -d' ' -f1)
+OLD_SUM=$(cat "$SUM_FILE" 2>/dev/null || true)
+if [ "$NEW_SUM" != "$OLD_SUM" ]; then
+    echo "dreamhub: the launcher plugin for the TV screen is new or changed."
+    echo "dreamhub: it loads at the next enigma2 restart (when it suits you): systemctl restart enigma2"
+    echo "dreamhub: DreamHub itself works in the browser already."
+    echo "$NEW_SUM" > "$SUM_FILE"
+else
+    echo "dreamhub: launcher plugin unchanged"
+fi
+
+# The main menu's icon: enigma2 looks for menu/<entry id>.png in the active skin's folder (the plugin's
+# entry id is dreamhub_tv); without a file the tile shows the puzzle piece. Copied into every skin that has
+# a menu folder (a few KB each), removed again by postrm. The GP4 skins keep the icon style that is not in use
+# in iconstyle_icons/<style>/menu and swap whole folders when the style changes, so those get it too.
+if [ -f "$PLUGIN_DIR/menu_icon.png" ]; then
+    for d in /usr/share/enigma2/*/menu /usr/share/enigma2/*/iconstyle_icons/*/menu; do
+        [ -d "$d" ] && cp "$PLUGIN_DIR/menu_icon.png" "$d/dreamhub_tv.png" 2>/dev/null || true
+    done
+fi
+
+# The VIDEO key: EasyMedia lists every Extensions/EasyMedia/<name>.plug (a pickled
+# PluginDescriptor, the format of its own "Plex Dream.plug", checked on the One on 2026-11-26).
+# This one starts the TV screens (plugin.openTV). Written only when EasyMedia is installed;
+# enigma2 reads the list when the key is pressed, so it needs no restart.
+EASY_DIR=/usr/lib/enigma2/python/Plugins/Extensions/EasyMedia
+if [ -d "$EASY_DIR" ] && [ -d "$PLUGIN_DIR" ]; then
+    cat > "$EASY_DIR/DreamHub TV.plug" <<'PLUG'
+ccopy_reg
+_reconstructor
+p0
+(cPlugins.Plugin
+PluginDescriptor
+p1
+c__builtin__
+object
+p2
+Ntp3
+Rp4
+(dp5
+S'iconstr'
+p6
+S'plugin.png'
+p7
+sS'name'
+p8
+S'DreamHub TV'
+p9
+sS'weight'
+p10
+I0
+sS'needsRestart'
+p11
+NsS'internal'
+p12
+I00
+sS'wakeupfnc'
+p13
+NsS'path'
+p14
+S'/usr/lib/enigma2/python/Plugins/Extensions/DreamHub'
+p15
+sS'_fnc'
+p16
+cPlugins.Extensions.DreamHub.plugin
+openTV
+p17
+sS'icon'
+p18
+NsS'where'
+p19
+(lp20
+I2
+aI0
+asS'helperfnc'
+p21
+NsS'description'
+p22
+S'Your library on the TV'
+p23
+sb.
+PLUG
+    cp "$PLUGIN_DIR/plugin.png" "$EASY_DIR/DreamHub TV.png" 2>/dev/null || true
+fi
+
+exit 0

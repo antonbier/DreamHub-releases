@@ -1,0 +1,72 @@
+#!/bin/sh
+# Tell this DreamHub which Dreambox to talk to.
+#
+#   dreamhub-setup <box address> [--writes | --no-writes]
+#
+#   dreamhub-setup 192.168.1.50
+#   dreamhub-setup http://dreambox.local --writes
+set -eu
+# DREAMHUB_DEFAULT_FILE only for tests.
+CONF="${DREAMHUB_DEFAULT_FILE:-/etc/default/dreamhub}"
+if [ -z "${DREAMHUB_DEFAULT_FILE:-}" ] && [ "$(id -u)" != 0 ]; then echo "dreamhub-setup: run it as root (sudo dreamhub-setup ...)" >&2; exit 1; fi
+ADDR="${1:-}"
+case "$ADDR" in
+  ""|-h|--help)
+    sed -n '2,8p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+esac
+shift
+WRITES=""
+for a in "$@"; do
+  case "$a" in
+    --writes) WRITES=1 ;;
+    --no-writes) WRITES=0 ;;
+    *) echo "dreamhub-setup: unknown option $a" >&2; exit 1 ;;
+  esac
+done
+case "$ADDR" in [Hh][Tt][Tt][Pp]://*|[Hh][Tt][Tt][Pp][Ss]://*) ;; *) ADDR="http://$ADDR" ;; esac
+SHOWN=$ADDR; SCH=http   # never print a login that is in the address (any message): with an @ only the part after the last one is shown
+case "$ADDR" in [Hh][Tt][Tt][Pp][Ss]://*) SCH=https ;; esac
+case "$ADDR" in *@*) SHOWN="$SCH://${ADDR##*@}" ;; esac
+
+# Look at the box before writing anything down: any web server answers
+# something, a Dreambox (or OpenWebif box) answers /web/about with <e2about>.
+if command -v curl >/dev/null 2>&1; then
+  BODY=$(mktemp); trap 'rm -f "$BODY"' EXIT
+  CODE=$(curl -s -m 8 -o "$BODY" -w '%{http_code}' "${ADDR%/}/web/about" || true)
+  if [ "$CODE" = 401 ]; then
+    echo "dreamhub-setup: the box at $SHOWN asks for a login (or the one in the address is wrong). Put it into the address: dreamhub-setup $SCH://root:<password>@${SHOWN#*://}; nothing was changed." >&2
+    exit 1
+  fi
+  if [ "$CODE" != 200 ] || ! grep -q '<e2about' "$BODY"; then
+    echo "dreamhub-setup: $SHOWN does not answer like a Dreambox (/web/about). Check the address; nothing was changed." >&2
+    exit 1
+  fi
+else
+  echo "dreamhub-setup: curl is not installed, so the address was not checked (apt install curl to have it checked)." >&2
+fi
+
+touch "$CONF"; chmod 600 "$CONF"   # it may hold the box's login
+set_var() { # name value
+  if grep -q "^#\{0,1\}$1=" "$CONF"; then
+    # & \ and | mean something in the replacement (a password may have them)
+    esc=$(printf '%s' "$2" | sed 's/[\\&|]/\\&/g')
+    sed -i "s|^#\{0,1\}$1=.*|$1=$esc|" "$CONF"
+  else
+    echo "$1=$2" >> "$CONF"
+  fi
+}
+set_var DREAMHUB_WEBCONTROL_URL "$ADDR"
+HINT=$SHOWN; [ "$SHOWN" = "$ADDR" ] || HINT="<box address with its login>"   # running the hint with the login left out would drop it
+[ -z "$WRITES" ] || set_var DREAMHUB_ENABLE_DEVICE_WRITES "$WRITES"
+
+systemctl daemon-reload >/dev/null 2>&1 || true
+systemctl enable dreamhub.service >/dev/null 2>&1 || true
+systemctl restart dreamhub.service || echo "dreamhub-setup: the service could not be restarted; see: journalctl -u dreamhub -n 20" >&2
+PORT=$(sed -n 's/^DREAMHUB_LISTEN_ADDR=.*:\([0-9][0-9]*\)$/\1/p' "$CONF" | tail -n 1)
+echo "DreamHub talks to $SHOWN now."
+if [ "$(sed -n 's/^DREAMHUB_ENABLE_DEVICE_WRITES=//p' "$CONF" | tail -n 1)" = 1 ]; then
+  echo "Changes to the box are switched on (each one still shows a preview first)."
+else
+  echo "Changes to the box are off (reading only). Switch them on with: dreamhub-setup $HINT --writes"
+fi
+echo "Open http://$(hostname -I 2>/dev/null | awk '{print $1}'):${PORT:-8765} in a browser."

@@ -1,0 +1,17 @@
+{
+  "manifest": 1,
+  "id": "plug-power",
+  "name": "Plug power",
+  "description": "A smart plug's power and voltage as large figures on the TV.",
+  "hosts": ["plug.lan"],
+  "sources": [
+    {"id": "power", "http": {"url": "http://plug.lan/status"}, "every": 30, "pick": {"watts": "$.apower", "volts": "$.voltage"}}
+  ],
+  "tv": {
+    "title": {"en": "Power", "de": "Strom"}, "icon": "extension", "block": "values", "source": "power",
+    "measures": [
+      {"label": "Power", "source": "power.watts", "unit": "W"},
+      {"label": "Voltage", "source": "power.volts", "unit": "V"}
+    ]
+  }
+}

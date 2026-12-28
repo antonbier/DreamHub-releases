@@ -1,0 +1,131 @@
+{
+  "manifest": 1,
+  "id": "weather",
+  "name": "Weather",
+  "description": "Today's weather from Open-Meteo (no account, no key) on the TV and as a start-page tile. Set latitude and longitude in the source's address to your place before importing (the example is Frankfurt). Weather data by Open-Meteo.com, CC BY 4.0.",
+  "hosts": [
+    "api.open-meteo.com"
+  ],
+  "internet": true,
+  "sources": [
+    {
+      "id": "w",
+      "http": {
+        "method": "GET",
+        "url": "https://api.open-meteo.com/v1/forecast?latitude=50.11&longitude=8.68&current=temperature_2m,apparent_temperature,wind_speed_10m&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=2"
+      },
+      "every": 1800,
+      "pick": {
+        "now": "$.current.temperature_2m",
+        "feels": "$.current.apparent_temperature",
+        "wind": "$.current.wind_speed_10m",
+        "max_today": "$.daily.temperature_2m_max[0]",
+        "min_today": "$.daily.temperature_2m_min[0]",
+        "rain_today": "$.daily.precipitation_probability_max[0]",
+        "max_tomorrow": "$.daily.temperature_2m_max[1]"
+      }
+    }
+  ],
+  "widgets": [
+    {
+      "type": "value",
+      "label": "Now",
+      "source": "w.now",
+      "unit": "°C",
+      "tile": true,
+      "section": "Now"
+    },
+    {
+      "type": "value",
+      "label": "Feels like",
+      "source": "w.feels",
+      "unit": "°C",
+      "section": "Now"
+    },
+    {
+      "type": "value",
+      "label": "Wind",
+      "source": "w.wind",
+      "unit": "km/h",
+      "section": "Now"
+    },
+    {
+      "type": "value",
+      "label": "High today",
+      "source": "w.max_today",
+      "unit": "°C",
+      "section": "Today and tomorrow"
+    },
+    {
+      "type": "value",
+      "label": "Low today",
+      "source": "w.min_today",
+      "unit": "°C",
+      "section": "Today and tomorrow"
+    },
+    {
+      "type": "value",
+      "label": "Rain today",
+      "source": "w.rain_today",
+      "unit": "%",
+      "section": "Today and tomorrow"
+    },
+    {
+      "type": "value",
+      "label": "High tomorrow",
+      "source": "w.max_tomorrow",
+      "unit": "°C",
+      "section": "Today and tomorrow"
+    },
+    {
+      "type": "text",
+      "text": "Weather data by Open-Meteo.com (CC BY 4.0)"
+    }
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "tv": {
+    "title": {
+      "en": "Weather",
+      "de": "Wetter",
+      "it": "Meteo"
+    },
+    "icon": "sun",
+    "block": "values",
+    "source": "w",
+    "start": true,
+    "measures": [
+      {
+        "label": "Now",
+        "source": "w.now",
+        "unit": "°C"
+      },
+      {
+        "label": "Feels like",
+        "source": "w.feels",
+        "unit": "°C"
+      },
+      {
+        "label": "High today",
+        "source": "w.max_today",
+        "unit": "°C"
+      },
+      {
+        "label": "Low today",
+        "source": "w.min_today",
+        "unit": "°C"
+      },
+      {
+        "label": "Rain today",
+        "source": "w.rain_today",
+        "unit": "%"
+      },
+      {
+        "label": "High tomorrow",
+        "source": "w.max_tomorrow",
+        "unit": "°C"
+      }
+    ]
+  }
+}

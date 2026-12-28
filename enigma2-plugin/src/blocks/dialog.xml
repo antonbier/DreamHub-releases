@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="dialog">
+  <widget name="dialog_panel" position="$DIALOG_LBL1_X,$DIALOG_LBL1_Y" size="$DIALOG_LBL1_W,$DIALOG_LBL1_H" backgroundColor="$COL_PANEL" cornerRadius="$DIALOG_LBL1_RADIUS" zPosition="1"/>
+  <widget name="dialog_title" position="$DIALOG_DIALOG_TITLE_X,$DIALOG_DIALOG_TITLE_Y" size="$DIALOG_DIALOG_TITLE_W,$DIALOG_DIALOG_TITLE_H" font="Bold;$DIALOG_DIALOG_TITLE_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="dialog_keys" position="$DIALOG_DIALOG_TEXT_X,$DIALOG_DIALOG_TEXT_Y" size="$DIALOG_KEYS_W,$DIALOG_DIALOG_TEXT_H" font="Bold;$DIALOG_DIALOG_TEXT_FONT" halign="left" valign="top" foregroundColor="$COL_ACCENT" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="dialog_text" position="$DIALOG_DIALOG_TEXT_X,$DIALOG_DIALOG_TEXT_Y" size="$DIALOG_DIALOG_TEXT_W,$DIALOG_DIALOG_TEXT_H" font="Regular;$DIALOG_DIALOG_TEXT_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget source="dialog_list" render="Listbox" position="$DIALOG_DIALOG_LIST_X,$DIALOG_DIALOG_LIST_Y" size="$DIALOG_DIALOG_LIST_W,$DIALOG_DIALOG_LIST_H" scrollbarMode="showNever" transparent="1" zPosition="3">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($DIALOG_DIALOG_LIST_E1_POS_X, 0), size=($DIALOG_DIALOG_LIST_E1_SIZE_W, $DIALOG_DIALOG_LIST_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0)
+      ],
+     "fonts": [gFont("Regular", $DIALOG_DIALOG_LIST_FONT1)], "itemHeight": $DIALOG_DIALOG_LIST_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="dialog_btn_a" position="$DIALOG_DIALOG_TEXT_X,$DIALOG_DIALOG_INPUT_Y" size="$DIALOG_BTN_W,$DIALOG_BTN_H" font="Bold;$DIALOG_DIALOG_TEXT_FONT" halign="center" valign="center" foregroundColor="$COL_BLACK_TEXT" backgroundColor="$COL_WHITE" cornerRadius="$START_HERO_PLAY_RADIUS" zPosition="4"/>
+  <widget name="dialog_btn_b" position="$DIALOG_DIALOG_TEXT_X,$DIALOG_DIALOG_INPUT_Y" size="$DIALOG_BTN_W,$DIALOG_BTN_H" font="Bold;$DIALOG_DIALOG_TEXT_FONT" halign="center" valign="center" foregroundColor="$COL_WHITE" backgroundColor="$COL_BUTTON2" cornerRadius="$START_HERO_PLAY_RADIUS" zPosition="4"/>
+  <widget name="dialog_qr" position="$DIALOG_QR_X,$DIALOG_QR_Y" size="$DIALOG_QR,$DIALOG_QR" scale="1" alphatest="off" zPosition="3"/>
+  <widget name="dialog_input" position="$DIALOG_DIALOG_INPUT_X,$DIALOG_DIALOG_INPUT_Y" size="$DIALOG_DIALOG_INPUT_W,$DIALOG_DIALOG_INPUT_H" font="Bold;$DIALOG_DIALOG_INPUT_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="dialog_strip" position="$DIALOG_DIALOG_STRIP_X,$DIALOG_DIALOG_STRIP_Y" size="$DIALOG_DIALOG_STRIP_W,$DIALOG_DIALOG_STRIP_H" font="Regular;$DIALOG_DIALOG_STRIP_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+</block>

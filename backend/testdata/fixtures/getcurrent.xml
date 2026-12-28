@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<e2currentserviceinformation>
+	<e2service>
+		<e2servicereference>1:0:19:2B70:3F3:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>ORF1 HD</e2servicename>
+		<e2providername>ORF</e2providername>
+		<e2videowidth>1280</e2videowidth>
+		<e2videoheight>720</e2videoheight>
+		<e2servicevideosize>1280x720</e2servicevideosize>
+		<e2iswidescreen></e2iswidescreen>
+		<e2apid>102</e2apid>
+		<e2vpid>101</e2vpid>
+		<e2pcrpid>101</e2pcrpid>
+		<e2pmtpid>100</e2pmtpid>
+		<e2txtpid>105</e2txtpid>
+		<e2tsid>1011</e2tsid>
+		<e2onid>1</e2onid>
+		<e2sid>11110</e2sid>
+	</e2service>
+	<e2eventlist>
+		<e2event>
+			<e2eventservicereference>1:0:19:2B70:3F3:1:C00000:0:0:0:</e2eventservicereference>
+			<e2eventservicename>ORF1 HD</e2eventservicename>
+			<e2eventprovidername>ORF</e2eventprovidername>
+			<e2eventid>20427</e2eventid>
+			<e2eventname>WaPo Seeblick</e2eventname>
+			<e2eventtitle>WaPo Seeblick</e2eventtitle>
+			<e2eventdescription>Licht und Schatten</e2eventdescription>
+			<e2eventstart>1790231091</e2eventstart>
+			<e2eventduration>2928</e2eventduration>
+			<e2eventremaining>1309</e2eventremaining>
+			<e2eventcurrenttime>1790232710.75</e2eventcurrenttime>
+			<e2eventdescriptionextended>keine erweiterte Sendungsinfo</e2eventdescriptionextended>
+		</e2event>
+		<e2event>
+			<e2eventservicereference>1:0:19:2B70:3F3:1:C00000:0:0:0:</e2eventservicereference>
+			<e2eventservicename>ORF1 HD</e2eventservicename>
+			<e2eventprovidername>ORF</e2eventprovidername>
+			<e2eventid>20428</e2eventid>
+			<e2eventname>Smart7 - Das Quiz mit den sieben Möglichkeiten</e2eventname>
+			<e2eventtitle>Smart7 - Das Quiz mit den sieben Möglichkeiten</e2eventtitle>
+			<e2eventdescription></e2eventdescription>
+			<e2eventstart>1790234019</e2eventstart>
+			<e2eventduration>2708</e2eventduration>
+			<e2eventremaining>2708</e2eventremaining>
+			<e2eventcurrenttime>1790232710.75</e2eventcurrenttime>
+			<e2eventdescriptionextended>keine erweiterte Sendungsinfo</e2eventdescriptionextended>
+		</e2event>
+	</e2eventlist>
+	<e2volume>
+		<e2result>True</e2result>
+		<e2resulttext>State</e2resulttext>
+		<e2current>100</e2current>
+		<e2ismuted>False</e2ismuted>
+	</e2volume>
+</e2currentserviceinformation>

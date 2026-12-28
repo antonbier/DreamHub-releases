@@ -1,0 +1,163 @@
+{
+  "manifest": 1,
+  "id": "homeassistant",
+  "name": "Home Assistant",
+  "description": "Ein Schalter von Home Assistant auf dem TV und im Web, dazu ein Temperatur- und ein Feuchtesensor. homeassistant.lan und die drei Entity-IDs (switch.living_room_lamp, sensor.living_room_…) durch deine ersetzen; nach dem Import einen langlebigen Zugriffstoken als Geheimnis token eintragen.",
+  "hosts": [
+    "homeassistant.lan"
+  ],
+  "secrets": [
+    "token"
+  ],
+  "sources": [
+    {
+      "id": "sw",
+      "http": {
+        "method": "GET",
+        "url": "http://homeassistant.lan:8123/api/states/switch.living_room_lamp",
+        "headers": {
+          "Authorization": "Bearer {secret:token}"
+        }
+      },
+      "every": 15,
+      "pick": {
+        "state": "$.state"
+      }
+    },
+    {
+      "id": "temp",
+      "http": {
+        "method": "GET",
+        "url": "http://homeassistant.lan:8123/api/states/sensor.living_room_temperature",
+        "headers": {
+          "Authorization": "Bearer {secret:token}"
+        }
+      },
+      "every": 120,
+      "pick": {
+        "state": "$.state"
+      }
+    },
+    {
+      "id": "hum",
+      "http": {
+        "method": "GET",
+        "url": "http://homeassistant.lan:8123/api/states/sensor.living_room_humidity",
+        "headers": {
+          "Authorization": "Bearer {secret:token}"
+        }
+      },
+      "every": 120,
+      "pick": {
+        "state": "$.state"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "set",
+      "title": "Lampe schalten",
+      "preview": "Lampe schalten: {value}.",
+      "value": {
+        "kind": "switch"
+      },
+      "steps": [
+        {
+          "http": {
+            "method": "POST",
+            "url": "http://homeassistant.lan:8123/api/services/switch/turn_{value}",
+            "headers": {
+              "Authorization": "Bearer {secret:token}",
+              "Content-Type": "application/json"
+            },
+            "body": "{\"entity_id\": \"switch.living_room_lamp\"}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "title": "Einschalten",
+      "steps": [
+        {
+          "http": {
+            "method": "POST",
+            "url": "http://homeassistant.lan:8123/api/services/switch/turn_on",
+            "headers": {
+              "Authorization": "Bearer {secret:token}",
+              "Content-Type": "application/json"
+            },
+            "body": "{\"entity_id\": \"switch.living_room_lamp\"}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "title": "Ausschalten",
+      "steps": [
+        {
+          "http": {
+            "method": "POST",
+            "url": "http://homeassistant.lan:8123/api/services/switch/turn_off",
+            "headers": {
+              "Authorization": "Bearer {secret:token}",
+              "Content-Type": "application/json"
+            },
+            "body": "{\"entity_id\": \"switch.living_room_lamp\"}"
+          }
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "type": "toggle",
+      "label": "Lampe",
+      "source": "sw.state",
+      "on": "on",
+      "off": "off",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Temperatur",
+      "source": "temp.state",
+      "unit": "°C",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Luftfeuchte",
+      "source": "hum.state",
+      "unit": "%"
+    }
+  ],
+  "tv": {
+    "title": {
+      "en": "Home Assistant",
+      "de": "Home Assistant",
+      "it": "Home Assistant"
+    },
+    "icon": "home",
+    "block": "switch",
+    "source": "sw",
+    "start": true,
+    "switch": {
+      "action": "set",
+      "state": "sw.state"
+    },
+    "measures": [
+      {
+        "label": "Temperatur",
+        "source": "temp.state",
+        "unit": "°C"
+      },
+      {
+        "label": "Luftfeuchte",
+        "source": "hum.state",
+        "unit": "%"
+      }
+    ]
+  }
+}

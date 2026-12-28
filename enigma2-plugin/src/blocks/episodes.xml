@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="episodes">
+  <widget name="list_panel" position="$EPISODES_LPANEL_X,$EPISODES_LPANEL_Y" size="$EPISODES_LPANEL_W,$EPISODES_LPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="side_panel" position="$EPISODES_RPANEL_X,$EPISODES_RPANEL_Y" size="$EPISODES_RPANEL_W,$EPISODES_RPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="chips" position="$EPISODES_CHIPS_X,$EPISODES_CHIPS_Y" size="$EPISODES_CHIPS_W,$EPISODES_CHIPS_H" font="Regular;$EPISODES_CHIPS_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+  <widget source="list" render="Listbox" position="$EPISODES_LIST_X,$EPISODES_LIST_Y" size="$EPISODES_LIST_W,$EPISODES_LIST_H" scrollbarMode="showOnDemand" transparent="1" zPosition="2">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($EPISODES_LIST_E1_POS_X, 0), size=($EPISODES_LIST_E1_SIZE_W, $EPISODES_LIST_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+      MultiContentEntryText(pos=($EPISODES_LIST_E2_POS_X, $EPISODES_LIST_E2_POS_Y), size=($EPISODES_LIST_E2_SIZE_W, $EPISODES_LIST_E2_SIZE_H), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1, color=$COLX_HEADING)
+      ],
+     "fonts": [gFont("Regular", $EPISODES_LIST_FONT1), gFont("Regular", $EPISODES_LIST_FONT2)], "itemHeight": $EPISODES_LIST_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="still" position="$EPISODES_STILL_X,$EPISODES_STILL_Y" size="$EPISODES_STILL_W,$EPISODES_STILL_H" alphatest="blend" scale="1"/>
+  <widget name="side_title" position="$EPISODES_SIDE_TITLE_X,$EPISODES_SIDE_TITLE_Y" size="$EPISODES_SIDE_TITLE_W,$EPISODES_SIDE_TITLE_H" font="Bold;$EPISODES_SIDE_TITLE_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="side_facts" position="$EPISODES_SIDE_FACTS_X,$EPISODES_SIDE_FACTS_Y" size="$EPISODES_SIDE_FACTS_W,$EPISODES_SIDE_FACTS_H" font="Regular;$EPISODES_SIDE_FACTS_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="side_text" position="$EPISODES_SIDE_TEXT_X,$EPISODES_SIDE_TEXT_Y" size="$EPISODES_SIDE_TEXT_W,$EPISODES_SIDE_TEXT_H" font="Regular;$EPISODES_SIDE_TEXT_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+</block>

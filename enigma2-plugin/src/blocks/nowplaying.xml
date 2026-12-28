@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="nowplaying">
+  <widget name="np_back" position="$NOWPLAYING_BAR_X,$NOWPLAYING_BAR_Y" size="$NOWPLAYING_BAR_W,$NOWPLAYING_BAR_H" backgroundColor="$COL_CHIP" cornerRadius="$NOWPLAYING_BAR_RADIUS" zPosition="2"/>
+  <widget name="np_fill" position="$NOWPLAYING_BAR_X,$NOWPLAYING_BAR_Y" size="$NOWPLAYING_BAR_W,$NOWPLAYING_BAR_H" backgroundColor="$COL_ACCENT" cornerRadius="$NOWPLAYING_BAR_RADIUS" zPosition="3"/>
+  <widget name="np_elapsed" position="$NOWPLAYING_ELAPSED_X,$NOWPLAYING_ELAPSED_Y" size="$NOWPLAYING_ELAPSED_W,$NOWPLAYING_ELAPSED_H" font="Bold;$NOWPLAYING_TIME_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="3"/>
+  <widget name="np_total" position="$NOWPLAYING_TOTAL_X,$NOWPLAYING_TOTAL_Y" size="$NOWPLAYING_TOTAL_W,$NOWPLAYING_TOTAL_H" font="Regular;$NOWPLAYING_TIME_FONT" halign="right" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_PANEL" transparent="1" zPosition="3"/>
+  <widget name="np_hint" position="$NOWPLAYING_HINT_X,$NOWPLAYING_HINT_Y" size="$NOWPLAYING_HINT_W,$NOWPLAYING_HINT_H" font="Regular;$NOWPLAYING_HINT_FONT" halign="left" valign="top" foregroundColor="$COL_MUTED" backgroundColor="$COL_PANEL" transparent="1" zPosition="3"/>
+</block>

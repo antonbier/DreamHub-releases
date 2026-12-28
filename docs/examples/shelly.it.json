@@ -1,0 +1,141 @@
+{
+  "manifest": 1,
+  "id": "shelly",
+  "name": "Presa Shelly",
+  "description": "Una presa o un relè Shelly dalla generazione 2 (Plus, Pro, Gen3, Gen4), direttamente nella LAN senza cloud: acceso/spento sulla TV e nel web, potenza, tensione, energia. Sostituisci shelly.lan con il suo indirizzo. La password del dispositivo deve essere disattivata.",
+  "hosts": [
+    "shelly.lan"
+  ],
+  "sources": [
+    {
+      "id": "st",
+      "http": {
+        "method": "GET",
+        "url": "http://shelly.lan/rpc/Switch.GetStatus?id=0"
+      },
+      "every": 15,
+      "pick": {
+        "on": "$.output",
+        "watts": "$.apower",
+        "volts": "$.voltage",
+        "wh": "$.aenergy.total",
+        "temp": "$.temperature.tC"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "set",
+      "title": "Commuta la presa",
+      "preview": "Commuta la presa: {value}.",
+      "params": {
+        "channel": "0"
+      },
+      "value": {
+        "kind": "switch"
+      },
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/relay/{param:channel}?turn={value}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "title": "Accendi",
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/rpc/Switch.Set?id=0&on=true"
+          }
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "title": "Spegni",
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/rpc/Switch.Set?id=0&on=false"
+          }
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "type": "toggle",
+      "label": "Presa",
+      "source": "st.on",
+      "on": "on",
+      "off": "off",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Potenza",
+      "source": "st.watts",
+      "unit": "W",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Tensione",
+      "source": "st.volts",
+      "unit": "V"
+    },
+    {
+      "type": "value",
+      "label": "Energia",
+      "source": "st.wh",
+      "unit": "Wh"
+    },
+    {
+      "type": "value",
+      "label": "Temperatura",
+      "source": "st.temp",
+      "unit": "°C"
+    }
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "tv": {
+    "title": {
+      "en": "Shelly plug",
+      "de": "Shelly-Steckdose",
+      "it": "Presa Shelly"
+    },
+    "icon": "power",
+    "block": "switch",
+    "source": "st",
+    "start": true,
+    "switch": {
+      "action": "set",
+      "state": "st.on"
+    },
+    "measures": [
+      {
+        "label": "Potenza",
+        "source": "st.watts",
+        "unit": "W"
+      },
+      {
+        "label": "Tensione",
+        "source": "st.volts",
+        "unit": "V"
+      },
+      {
+        "label": "Energia",
+        "source": "st.wh",
+        "unit": "Wh"
+      }
+    ]
+  }
+}

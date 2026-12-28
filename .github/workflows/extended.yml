@@ -1,0 +1,44 @@
+name: Browser smoke test
+
+# Opens every page of the UI at desktop and phone width against the mock
+# backend and fails on an uncaught error, a console error, an /api answer of
+# 5xx, a missing heading or sideways scrolling (frontend/e2e/smoke.mjs). It is
+# not run on a push (it takes minutes and needs a browser): start it from the
+# Actions tab before a release. It has not been run on GitHub yet: if the first
+# run fails to start the browser or the servers, fix this file, not the UI
+# (docs/CI_MINUTES.md).
+
+on:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.27"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Install the frontend and a browser
+        working-directory: frontend
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Start the mock backend and the dev server
+        run: |
+          (cd backend && DREAMHUB_DATA_DIR="$RUNNER_TEMP/dh-smoke" go run ./cmd/dreamhub > "$RUNNER_TEMP/backend.log" 2>&1 &)
+          (cd frontend && npm run dev > "$RUNNER_TEMP/vite.log" 2>&1 &)
+          for i in $(seq 1 60); do
+            if curl -fs http://localhost:8765/api/v1/navigation >/dev/null && curl -fs http://localhost:5173/ >/dev/null; then exit 0; fi
+            sleep 3
+          done
+          echo "the servers did not come up"; tail -20 "$RUNNER_TEMP/backend.log" "$RUNNER_TEMP/vite.log"; exit 1
+      - name: Smoke test
+        working-directory: frontend
+        run: npm run smoke

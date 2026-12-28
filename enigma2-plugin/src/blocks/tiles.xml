@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="tiles">
+  <widget source="tiles" render="Listbox" position="$TILES_TILES_X,$TILES_TILES_Y" size="$TILES_TILES_W,$TILES_TILES_H" mode="grid" margin="$TILES_TILES_MARGIN_X,$TILES_TILES_MARGIN_Y" scrollbarMode="showNever" transparent="1">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=(0, 0), size=($TILES_TILES_E1_SIZE_W, $TILES_TILES_E1_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=0, color=$COLX_WHITE, backcolor=$COLX_TILE, backcolor_sel=$COLX_BLUE)
+      ],
+     "fonts": [gFont("Bold", $TILES_TILES_FONT1)], "itemWidth": $TILES_TILES_ITEM_W, "itemHeight": $TILES_TILES_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="tile_hint" position="$TILES_TILE_HINT_X,$TILES_TILE_HINT_Y" size="$TILES_TILE_HINT_W,$TILES_TILE_HINT_H" font="Regular;$TILES_TILE_HINT_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+</block>

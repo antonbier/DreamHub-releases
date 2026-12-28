@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="detail">
+  <widget name="detail_panel" position="$DETAIL_PANEL_X,$DETAIL_PANEL_Y" size="$DETAIL_PANEL_W,$DETAIL_PANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="detail_wpanel" position="$DETAIL_WPANEL_X,$DETAIL_WPANEL_Y" size="$DETAIL_WPANEL_W,$DETAIL_WPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="hero" position="$DETAIL_HERO_X,$DETAIL_HERO_Y" size="$DETAIL_HERO_W,$DETAIL_HERO_H" alphatest="blend" scale="1"/>
+  <widget name="detail_title" position="$DETAIL_DETAIL_TITLE_X,$DETAIL_DETAIL_TITLE_Y" size="$DETAIL_DETAIL_TITLE_W,$DETAIL_DETAIL_TITLE_H" font="Bold;$DETAIL_DETAIL_TITLE_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget name="detail_star" position="$DETAIL_STAR_X,$DETAIL_STAR_Y" size="$STAR_SIZE,$STAR_SIZE" alphatest="blend"/>
+  <widget name="detail_rating" position="$DETAIL_RATING_X,$DETAIL_DETAIL_FACTS_Y" size="$DETAIL_RATING_W,$DETAIL_DETAIL_FACTS_H" font="Bold;$DETAIL_RATING_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget name="detail_facts" position="$DETAIL_DETAIL_FACTS_X,$DETAIL_DETAIL_FACTS_Y" size="$DETAIL_DETAIL_FACTS_W,$DETAIL_DETAIL_FACTS_H" font="Regular;$DETAIL_DETAIL_FACTS_FONT" halign="left" valign="top" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+  <widget name="detail_text" position="$DETAIL_DETAIL_TEXT_X,$DETAIL_DETAIL_TEXT_Y" size="$DETAIL_DETAIL_TEXT_W,$DETAIL_DETAIL_TEXT_H" font="Regular;$DETAIL_DETAIL_TEXT_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="detail_label" position="$DETAIL_DETAIL_LABEL_X,$DETAIL_DETAIL_LABEL_Y" size="$DETAIL_DETAIL_LABEL_W,$DETAIL_DETAIL_LABEL_H" font="Bold;$DETAIL_DETAIL_LABEL_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget source="menu_list" render="Listbox" position="$DETAIL_MENU_LIST_X,$DETAIL_MENU_LIST_Y" size="$DETAIL_MENU_LIST_W,$DETAIL_MENU_LIST_H" scrollbarMode="showNever" transparent="1" zPosition="2">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($DETAIL_MENU_LIST_E1_POS_X, 0), size=($DETAIL_MENU_LIST_E1_SIZE_W, $DETAIL_MENU_LIST_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0)
+      ],
+     "fonts": [gFont("Regular", $DETAIL_MENU_LIST_FONT1)], "itemHeight": $DETAIL_MENU_LIST_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="detail_where" position="$DETAIL_DETAIL_WHERE_X,$DETAIL_DETAIL_WHERE_Y" size="$DETAIL_DETAIL_WHERE_W,$DETAIL_DETAIL_WHERE_H" font="Regular;$DETAIL_DETAIL_WHERE_FONT" halign="left" valign="top" foregroundColor="$Heading" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+</block>

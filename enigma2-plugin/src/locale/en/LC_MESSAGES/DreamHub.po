@@ -1,0 +1,1644 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: DreamHub 0.1.0\n"
+"PO-Revision-Date: 2026-12-06 12:00+0000\n"
+"Last-Translator: DreamHub\n"
+"Language-Team: DreamHub (en)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+# The TV screens (docs/PLAN_TV.md)
+
+msgid "A sentence for the evening (assistant)"
+msgstr "Explain the evening pick on Start"
+
+msgid "Assistant"
+msgstr "Assistant"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Back, close"
+msgstr "Back, close"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Change"
+msgstr "Change"
+
+msgid "Choose, open"
+msgstr "Choose, open"
+
+msgid "Context menu"
+msgstr "Context menu"
+
+msgid "Continue watching"
+msgstr "Continue watching"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Down"
+msgstr "Down"
+
+msgid "DreamHub is not answering"
+msgstr "DreamHub is not answering"
+
+msgid "DreamHub on the box is older than this plugin"
+msgstr "DreamHub on the box is older than this plugin"
+
+msgid "Films"
+msgstr "Films"
+
+msgid "Filter"
+msgstr "Filter"
+
+msgid "Jump to a page"
+msgstr "Jump to a page"
+
+msgid "Keys"
+msgstr "Keys"
+
+msgid "Left"
+msgstr "Left"
+
+msgid "Library"
+msgstr "Library"
+
+msgid "Next page"
+msgstr "Next page"
+
+msgid "Next season"
+msgstr "Next season"
+
+msgid "Not enough free memory for this screen. Close other things and try again."
+msgstr "Not enough free memory for this screen. Close other things and try again."
+
+msgid "Nothing here yet"
+msgstr "Nothing here yet"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Offer the next episode"
+msgstr "Offer the next episode"
+
+msgid "Pictures are off to save memory"
+msgstr "Pictures are off to save memory"
+
+msgid "Play, continue where you stopped"
+msgstr "Play, continue where you stopped"
+
+msgid "Playback"
+msgstr "Playback"
+
+msgid "Please update the plugin"
+msgstr "Please update the plugin"
+
+msgid "Previous page"
+msgstr "Previous page"
+
+msgid "Previous season"
+msgstr "Previous season"
+
+msgid "Profile on the TV"
+msgstr "Profile on the TV"
+
+msgid "Right"
+msgstr "Right"
+
+msgid "Series"
+msgstr "Series"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Sign in automatically"
+msgstr "Sign in automatically"
+
+msgid "Signing in"
+msgstr "Signing in"
+
+msgid "Sort and more"
+msgstr "Sort and more"
+
+msgid "Source"
+msgstr "Source"
+
+msgid "The keys of this page"
+msgstr "The keys of this page"
+
+msgid "The only profile"
+msgstr "The only profile"
+
+msgid "Up"
+msgstr "Up"
+
+msgid "Check that DreamHub is running, then press OK to try again"
+msgstr "Check that DreamHub is running, then press OK to try again"
+
+msgid "Install the newest DreamHub package on the box"
+msgstr "Install the newest DreamHub package on the box"
+
+msgid "The session ended. Close this screen and open it again."
+msgstr "The session ended. Close this screen and open it again."
+
+msgid "Choose the profile for the TV in the DreamHub settings on your phone"
+msgstr "Choose the profile for the TV in the DreamHub settings on your phone"
+
+msgid "Too many wrong PINs. Try again later."
+msgstr "Too many wrong PINs. Try again later."
+
+msgid "This profile has nothing to show here"
+msgstr "This profile has nothing to show here"
+
+msgid "All"
+msgstr "All"
+
+msgid "Unwatched"
+msgstr "Unwatched"
+
+msgid "Started"
+msgstr "Started"
+
+msgid "Watched"
+msgstr "Watched"
+
+msgid "On"
+msgstr "On"
+
+msgid "Off"
+msgstr "Off"
+
+msgid "hours"
+msgstr "hours"
+
+msgid "seconds"
+msgstr "seconds"
+
+msgid "Play"
+msgstr "Play"
+
+msgid "Mark as seen"
+msgstr "Mark as seen"
+
+msgid "Change this in DreamHub on your phone"
+msgstr "Change this in DreamHub on your phone"
+
+msgid "Enter the PIN"
+msgstr "Enter the PIN"
+
+msgid "Wrong PIN"
+msgstr "Wrong PIN"
+
+msgid "DreamHub TV"
+msgstr "DreamHub TV"
+
+msgid "Your library on the TV"
+msgstr "Your library on the TV"
+
+msgid "Move"
+msgstr "Move"
+
+msgid "Something went wrong"
+msgstr "Something went wrong"
+
+msgid "DreamHub answered with an error. Press OK to try again"
+msgstr "DreamHub answered with an error. Press OK to try again"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Season"
+msgstr "Season"
+
+msgid "The source is switched off"
+msgstr "The source is switched off"
+
+msgid "No episodes"
+msgstr "No episodes"
+
+msgid "Next episode in %d seconds"
+msgstr "Next episode in %d seconds"
+
+msgid "Start"
+msgstr "Start"
+
+msgid "Tonight"
+msgstr "Tonight"
+
+msgid "Tonight on TV"
+msgstr "Tonight on TV"
+
+msgid "For the evening"
+msgstr "For the evening"
+
+msgid "Recording planned"
+msgstr "Recording planned"
+
+msgid "A series you follow"
+msgstr "A series you follow"
+
+msgid "Prime time"
+msgstr "Prime time"
+
+msgid "Recording finished: %s"
+msgstr "Recording finished: %s"
+
+msgid "Timer conflict: %s"
+msgstr "Timer conflict: %s"
+
+msgid "The disk is %d%% full"
+msgstr "The disk is %d%% full"
+
+msgid "Now available: %s"
+msgstr "Now available: %s"
+
+msgid "Notice"
+msgstr "Notice"
+
+msgid "All of tonight"
+msgstr "TV picks for today"
+
+msgid "Next recording: %s  %s"
+msgstr "Next recording: %s  %s"
+
+msgid "Recording now: %s"
+msgstr "Recording now: %s"
+
+msgid "No recording planned"
+msgstr "No recording planned"
+
+msgid "About %d h of recording left"
+msgstr "About %d h of recording left"
+
+msgid "%s offline"
+msgstr "%s offline"
+
+msgid "The box is not answering"
+msgstr "The box is not answering"
+
+msgid "The receiver did not answer DreamHub. Press OK to try again"
+msgstr "The receiver did not answer DreamHub. Press OK to try again"
+
+msgid "A media server is switched off"
+msgstr "A media server is switched off"
+
+msgid "Switch it on and press OK to try again"
+msgstr "Switch it on and press OK to try again"
+
+msgid "Change setting"
+msgstr "Change setting"
+
+msgid "Mon"
+msgstr "Mon"
+
+msgid "Tue"
+msgstr "Tue"
+
+msgid "Wed"
+msgstr "Wed"
+
+msgid "Thu"
+msgstr "Thu"
+
+msgid "Fri"
+msgstr "Fri"
+
+msgid "Sat"
+msgstr "Sat"
+
+msgid "Sun"
+msgstr "Sun"
+
+msgid "January"
+msgstr "January"
+
+msgid "February"
+msgstr "February"
+
+msgid "March"
+msgstr "March"
+
+msgid "April"
+msgstr "April"
+
+msgid "May"
+msgstr "May"
+
+msgid "June"
+msgstr "June"
+
+msgid "July"
+msgstr "July"
+
+msgid "August"
+msgstr "August"
+
+msgid "September"
+msgstr "September"
+
+msgid "October"
+msgstr "October"
+
+msgid "November"
+msgstr "November"
+
+msgid "December"
+msgstr "December"
+
+msgid "All day"
+msgstr "All day"
+
+msgid "Today"
+msgstr "Today"
+
+msgid "No events on this day"
+msgstr "No events on this day"
+
+msgid "Photos"
+msgstr "Photos"
+
+msgid "Playing"
+msgstr "Playing"
+
+msgid "Paused"
+msgstr "Paused"
+
+msgid "Shuffle"
+msgstr "Shuffle"
+
+msgid "Pause or continue"
+msgstr "Pause or continue"
+
+msgid "Previous photo"
+msgstr "Previous photo"
+
+msgid "Next photo"
+msgstr "Next photo"
+
+msgid "Back to the albums"
+msgstr "Back to the albums"
+
+msgid "The photo server is not answering"
+msgstr "The photo server is not answering"
+
+msgid "Back ten photos"
+msgstr "Back ten photos"
+
+msgid "Forward ten photos"
+msgstr "Forward ten photos"
+
+msgid "Music"
+msgstr "Music"
+
+msgid "Stopped"
+msgstr "Stopped"
+
+msgid "Play from here"
+msgstr "Play from here"
+
+msgid "Play or stop"
+msgstr "Play or stop"
+
+msgid "Previous song"
+msgstr "Previous song"
+
+msgid "Next song"
+msgstr "Next song"
+
+msgid "Repeat"
+msgstr "Repeat"
+
+msgid "Repeat all"
+msgstr "Repeat all"
+
+msgid "Repeat one"
+msgstr "Repeat one"
+
+msgid "Shuffle on"
+msgstr "Shuffle on"
+
+msgid "A media server is not answering"
+msgstr "A media server is not answering"
+
+msgid "This song could not be played"
+msgstr "This song could not be played"
+
+msgid "Other boxes"
+msgstr "Other boxes"
+
+msgid "Live"
+msgstr "Live"
+
+msgid "Recordings"
+msgstr "Recordings"
+
+msgid "Offline"
+msgstr "Offline"
+
+msgid "A tuner is free"
+msgstr "A tuner is free"
+
+msgid "Someone is watching"
+msgstr "Someone is watching"
+
+msgid "A recording is running"
+msgstr "A recording is running"
+
+msgid "Tuners unknown"
+msgstr "Tuners unknown"
+
+msgid "Watching now"
+msgstr "Watching now"
+
+msgid "Recording now"
+msgstr "Recording now"
+
+msgid "%d of %d tuners in use"
+msgstr "%d of %d tuners in use"
+
+msgid "You marked it as seen"
+msgstr "You marked it as seen"
+
+msgid "Also recorded: %d"
+msgstr "Also recorded: %d"
+
+msgid "A recording is planned"
+msgstr "A recording is planned"
+
+msgid "On again: %s  %s"
+msgstr "On again: %s  %s"
+
+msgid "In your library"
+msgstr "In your library"
+
+msgid "Nothing known about this title"
+msgstr "Nothing known about this title"
+
+msgid "The receiver did not answer: the facts are incomplete"
+msgstr "The receiver did not answer: the facts are incomplete"
+
+msgid "Open DreamHub TV once and enter the PIN"
+msgstr "Open DreamHub TV once and enter the PIN"
+
+msgid "DreamHub: seen? recorded? on again?"
+msgstr "DreamHub: seen? recorded? on again?"
+
+msgid "Continue watching, tonight and what is new, on one page"
+msgstr "Continue watching, tonight and what is new, on one page"
+
+msgid "Films and series of every source: the media servers and your boxes"
+msgstr "Films and series of every source: the media servers and your boxes"
+
+msgid "Timers, recordings and broadcasts that matter tonight"
+msgstr "Timers, recordings and broadcasts that matter tonight"
+
+msgid "Live TV and recordings of your other boxes"
+msgstr "Live TV and recordings of your other boxes"
+
+msgid "Albums of your media servers"
+msgstr "Albums of your media servers"
+
+msgid "Albums and slideshows"
+msgstr "Albums and slideshows"
+
+msgid "How DreamHub behaves on this TV"
+msgstr "How DreamHub behaves on this TV"
+
+msgid "DreamHub settings"
+msgstr "DreamHub settings"
+
+msgid "No description"
+msgstr "No description"
+
+msgid "Where it lies"
+msgstr "Source"
+
+msgid "Previous area"
+msgstr "Previous area"
+
+msgid "Next area"
+msgstr "Next area"
+
+msgid "%d episodes"
+msgstr "%d episodes"
+
+msgid "Watchlist"
+msgstr "Watchlist"
+
+msgid "Remove from the watchlist"
+msgstr "Remove from the watchlist"
+
+msgid "Add to the watchlist"
+msgstr "Add to the watchlist"
+
+msgid "This plugin"
+msgstr "This plugin"
+
+msgid "Ask before quitting"
+msgstr "Ask before quitting"
+
+msgid "Quit DreamHub TV?"
+msgstr "Quit DreamHub TV?"
+
+msgid "Yes"
+msgstr "Yes"
+
+msgid "No"
+msgstr "No"
+
+msgid "Not available yet"
+msgstr "Not available yet"
+
+msgid "It is on your watchlist, but no server or box has it yet."
+msgstr "It is on your watchlist, but no server or box has it yet."
+
+msgid "Recently added"
+msgstr "Recently added"
+
+msgid "Title"
+msgstr "Title"
+
+msgid "Year"
+msgstr "Year"
+
+msgid "Rating"
+msgstr "Rating"
+
+msgid "Sort"
+msgstr "Sort"
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Filtered"
+msgstr "Filtered"
+
+msgid "%d titles"
+msgstr "%d titles"
+
+msgid "%ds"
+msgstr "%ds"
+
+msgid "Remove the filters"
+msgstr "Remove the filters"
+
+msgid "New"
+msgstr "New"
+
+msgid "Filter & sort"
+msgstr "Filter & sort"
+
+msgid "%d watched"
+msgstr "%d watched"
+
+msgid "%d of %d watched"
+msgstr "%d of %d watched"
+
+msgid "All unwatched episodes"
+msgstr "All unwatched episodes"
+
+msgid "Mark the season as seen"
+msgstr "Mark the season as seen"
+
+msgid "Mark the series as seen"
+msgstr "Mark the series as seen"
+
+msgid "Play from"
+msgstr "Play from"
+
+msgid "Start from the beginning"
+msgstr "Start from the beginning"
+
+msgid "Choose the source ..."
+msgstr "Choose the source ..."
+
+msgid "Live TV"
+msgstr "Live TV"
+
+msgid "Programme"
+msgstr "Programme"
+
+msgid "Timers"
+msgstr "Timers"
+
+msgid "Tomorrow"
+msgstr "Tomorrow"
+
+msgid "Bouquet"
+msgstr "Bouquet"
+
+msgid "As last seen"
+msgstr "As last seen"
+
+msgid "More"
+msgstr "More"
+
+msgid "Mark as seen on %s: %d"
+msgstr "Mark as seen on %s: %d"
+
+msgid "At the top: the header row of the pages"
+msgstr "At the top: the header row of the pages"
+
+msgid "Up; at the top: the header row of the pages"
+msgstr "Up; at the top: the header row of the pages"
+
+msgid "1 episode"
+msgstr "1 episode"
+
+msgid "Specials"
+msgstr "Specials"
+
+msgid "Now"
+msgstr "Now"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "until %s"
+msgstr "until %s"
+
+msgid "1 track"
+msgstr "1 track"
+
+msgid "%d tracks"
+msgstr "%d tracks"
+
+msgid "ARROWS"
+msgstr "ARROWS"
+
+msgid "UP"
+msgstr "UP"
+
+msgid "In the filter panel: reset"
+msgstr "In the filter panel: reset"
+
+msgid "Mark as seen; in the filter panel: show the result"
+msgstr "Mark as seen; in the filter panel: show the result"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Show the result"
+msgstr "Show the result"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Apps"
+msgstr "Apps"
+
+msgid "Next recording"
+msgstr "Next recording"
+
+msgid "This evening"
+msgstr "This evening"
+
+msgid "Apps and devices of your home"
+msgstr "Apps and devices of your home"
+
+msgid "Next: %s"
+msgstr "Next: %s"
+
+msgid "No events"
+msgstr "No events"
+
+msgid "%s on"
+msgstr "%s on"
+
+msgid "Not reachable"
+msgstr "Not reachable"
+
+msgid "Reading ..."
+msgstr "Reading ..."
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "Not supported here"
+msgstr "Not supported here"
+
+msgid "OK saves, EXIT cancels"
+msgstr "OK saves, EXIT cancels"
+
+msgid "Nothing to change"
+msgstr "Nothing to change"
+
+msgid "Saved"
+msgstr "Saved"
+
+msgid "Switch"
+msgstr "Switch"
+
+msgid "Resume at %d%%"
+msgstr "Resume at %d%%"
+
+msgid "Open season"
+msgstr "Open season"
+
+msgid "%d broadcasts tonight"
+msgstr "%d broadcasts tonight"
+
+msgid "Nothing special tonight"
+msgstr "Nothing special tonight"
+
+msgid "Open the app"
+msgstr "Open the app"
+
+msgid "Save the change"
+msgstr "Save the change"
+
+msgid "Drop the change, back"
+msgstr "Drop the change, back"
+
+msgid "Measurements"
+msgstr "Measurements"
+
+msgid "Period"
+msgstr "Period"
+
+msgid "This year"
+msgstr "This year"
+
+msgid "Last year"
+msgstr "Last year"
+
+msgid "Older"
+msgstr "Older"
+
+msgid "Reset filters"
+msgstr "Reset filters"
+
+msgid "Albums"
+msgstr "Albums"
+
+msgid "Artists"
+msgstr "Artists"
+
+msgid "Artist"
+msgstr "Artist"
+
+msgid "Timeline"
+msgstr "Timeline"
+
+msgid "Newest"
+msgstr "Newest"
+
+msgid "Oldest"
+msgstr "Oldest"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Whole year"
+msgstr "Whole year"
+
+msgid "Sort; on the timeline: jump to a month"
+msgstr "Sort; on the timeline: jump to a month"
+
+msgid "Jump to"
+msgstr "Jump to"
+
+msgid "Most photos"
+msgstr "Most photos"
+
+msgid "1 photo"
+msgstr "1 photo"
+
+msgid "%d photos"
+msgstr "%d photos"
+
+msgid "All artists"
+msgstr "All artists"
+
+msgid "All years"
+msgstr "All years"
+
+msgid "No date"
+msgstr "No date"
+
+msgid "Unknown artist"
+msgstr "Unknown artist"
+
+msgid "Plan a recording"
+msgstr "Plan a recording"
+
+msgid "The same programme is planned already: %s"
+msgstr "The same programme is planned already: %s"
+
+msgid "A timer for this exists already: %s"
+msgstr "A timer for this exists already: %s"
+
+msgid "Clashes with another timer: %s"
+msgstr "Clashes with another timer: %s"
+
+msgid "A recording is planned already"
+msgstr "A recording is planned already"
+
+msgid "Recording %s - %s"
+msgstr "Recording %s - %s"
+
+msgid "Record: %s"
+msgstr "Record: %s"
+
+msgid "Record this broadcast"
+msgstr "Record this broadcast"
+
+msgid "Record"
+msgstr "Record"
+
+msgid "On now"
+msgstr "On now"
+
+msgid "Grid"
+msgstr "Grid"
+
+msgid "Time line"
+msgstr "Time line"
+
+msgid "%s (off)"
+msgstr "%s (off)"
+
+msgid "On: %s"
+msgstr "On: %s"
+
+msgid "Untitled album"
+msgstr "Untitled album"
+
+msgid "1 album"
+msgstr "1 album"
+
+msgid "%d albums"
+msgstr "%d albums"
+
+msgid "Open the album or the artist"
+msgstr "Open the album or the artist"
+
+msgid "Open the album or the day"
+msgstr "Open the album or the day"
+
+msgid "One level up"
+msgstr "One level up"
+
+msgid "The box does not answer. Is it switched on and on the same network?"
+msgstr "The box does not answer. Is it switched on and on the same network?"
+
+msgid "%d channels"
+msgstr "%d channels"
+
+msgid "Record on which channel?"
+msgstr "Record on which channel?"
+
+msgid "Show 1 title"
+msgstr "Show 1 title"
+
+msgid "Show %d titles"
+msgstr "Show %d titles"
+
+msgid "OK Open | EXIT Back"
+msgstr "OK Open · EXIT Back"
+
+msgid "OK Open | EXIT Close"
+msgstr "OK Open · EXIT Close"
+
+msgid "OK Plan | EXIT Back"
+msgstr "OK Plan · EXIT Back"
+
+msgid "EXIT Back"
+msgstr "EXIT Back"
+
+msgid "OK Save | EXIT Drop"
+msgstr "OK Save · EXIT Drop"
+
+msgid "OK Change | EXIT Close"
+msgstr "OK Change · EXIT Close"
+
+msgid "OK Choose | EXIT Back"
+msgstr "OK Choose · EXIT Back"
+
+msgid "RED"
+msgstr "RED"
+
+msgid "GREEN"
+msgstr "GREEN"
+
+msgid "YELLOW"
+msgstr "YELLOW"
+
+msgid "BLUE"
+msgstr "BLUE"
+
+msgid "Remember the PIN for"
+msgstr "Remember the PIN for"
+
+msgid "Wait before it plays"
+msgstr "Wait before the next episode"
+
+msgid "day"
+msgstr "day"
+
+msgid "days"
+msgstr "days"
+
+msgid "Always ask"
+msgstr "Always ask"
+
+msgid "%d broadcasts"
+msgstr "%d broadcasts"
+
+msgid "1 broadcast"
+msgstr "1 broadcast"
+
+msgid "Open on your phone"
+msgstr "Open on your phone"
+
+msgid "Looking for the address ..."
+msgstr "Looking for the address ..."
+
+msgid "No address a phone can use was found."
+msgstr "No address a phone can use was found."
+
+msgid "Connect the box to your home network, then press OK to try again."
+msgstr "Connect the box to your home network, then press OK to try again."
+
+msgid "The picture could not be loaded. Open this address in your phone's browser:"
+msgstr "The picture could not be loaded. Open this address in your phone's browser:"
+
+msgid "Press OK to try again."
+msgstr "Press OK to try again."
+
+msgid "OK shows the QR code"
+msgstr "OK shows the QR code"
+
+msgid "OK opens it"
+msgstr "OK opens it"
+
+msgid "Scan the code with your phone's camera, or open this address in its browser:"
+msgstr "Scan the code with your phone's camera, or open this address in its browser:"
+
+msgid "Welcome to DreamHub"
+msgstr "Welcome to DreamHub"
+
+msgid "Open %s on the right to see what is on. A media library is optional."
+msgstr "Open %s on the right to see what is on. A media library is optional."
+
+msgid "A media library is optional: set it up in the browser"
+msgstr "A media library is optional: set it up in the browser"
+
+msgid "PIN: delete the last digit"
+msgstr "PIN: delete the last digit"
+
+msgid "0-9 · LEFT: delete a digit"
+msgstr "0-9 · LEFT: delete a digit"
+
+msgid "Previous episode"
+msgstr "Previous episode"
+
+msgid "Next episode"
+msgstr "Next episode"
+
+msgid "No title matches this filter"
+msgstr "No title matches this filter"
+
+msgid "Press YELLOW to show all titles, or RED to change the filter"
+msgstr "Press YELLOW to show all titles, or RED to change the filter"
+
+msgid "More albums could not be loaded. Scroll down to try again"
+msgstr "More albums could not be loaded. Scroll down to try again"
+
+msgid "Photos are not set up yet"
+msgstr "Photos are not set up yet"
+
+msgid "Connect your photo server in the DreamHub settings on your phone"
+msgstr "Connect your photo server in the DreamHub settings on your phone"
+
+msgid "The photo server refused the key"
+msgstr "The photo server refused the key"
+
+msgid "Check the key in the DreamHub settings on your phone"
+msgstr "Check the key in the DreamHub settings on your phone"
+
+msgid "Check that it is switched on, then press OK to try again"
+msgstr "Check that it is switched on, then press OK to try again"
+
+msgid "planned: %s"
+msgstr "planned: %s"
+
+msgid "Planned on %s"
+msgstr "Planned on %s"
+
+msgid "set on the phone"
+msgstr "set on the phone"
+
+msgid "CH-  Card  CH+"
+msgstr "CH-  Card  CH+"
+
+msgid "Previous continue card"
+msgstr "Previous continue card"
+
+msgid "Next continue card"
+msgstr "Next continue card"
+
+msgid "Play next episode"
+msgstr "Play next episode"
+
+msgid "Planned recordings"
+msgstr "Planned recordings"
+
+msgid "Loading the library"
+msgstr "Loading the library"
+
+msgid "Watch now"
+msgstr "Watch now"
+
+msgid "Running recording"
+msgstr "Running recording"
+
+msgid "OK Options | EXIT Back"
+msgstr "OK Options · EXIT Back"
+
+msgid "Stop"
+msgstr "Stop"
+
+msgid "Back ten seconds"
+msgstr "Back ten seconds"
+
+msgid "Forward ten seconds"
+msgstr "Forward ten seconds"
+
+msgid "Play or continue"
+msgstr "Play or continue"
+
+msgid "Down: %s"
+msgstr "Down: %s"
+
+msgid "This source cannot jump inside a song"
+msgstr "This source cannot jump inside a song"
+
+msgid "Larger small texts (sofa)"
+msgstr "Larger small texts (sofa)"
+
+msgid "Film"
+msgstr "Film"
+
+msgid "Recording"
+msgstr "Recording"
+
+msgid "Switch on this box?"
+msgstr "Switch on this box?"
+
+msgid "A wake-up signal is sent over the network."
+msgstr "A wake-up signal is sent over the network."
+
+msgid "The box needs a minute to start."
+msgstr "The box needs a minute to start."
+
+msgid "The signal is sent. Try again in a minute."
+msgstr "The signal is sent. Try again in a minute."
+
+msgid "The signal could not be sent"
+msgstr "The signal could not be sent"
+
+msgid "TV picks for today"
+msgstr "TV picks for today"
+
+msgid "Room for %d h"
+msgstr "Room for %d h"
+
+msgid "Before 20:15"
+msgstr "Before 20:15"
+
+msgid "From 20:15"
+msgstr "From 20:15"
+
+msgid "Later this evening"
+msgstr "Later this evening"
+
+msgid "Search"
+msgstr "Search"
+
+msgid "Mark as unseen"
+msgstr "Mark as unseen"
+
+msgid "Mark as unseen on %s: %d"
+msgstr "Mark as unseen on %s: %d"
+
+msgid "Remove from Continue watching"
+msgstr "Remove from Continue watching"
+
+msgid "Move to the trash"
+msgstr "Move to the trash"
+
+msgid "Move %d recordings to the trash"
+msgstr "Move %d recordings to the trash"
+
+msgid "Select several"
+msgstr "Select several"
+
+msgid "%d marked"
+msgstr "%d marked"
+
+msgid "Marked"
+msgstr "Marked"
+
+msgid "OK Mark | BLUE Actions | EXIT Done"
+msgstr "OK Mark | BLUE Actions | EXIT Done"
+
+msgid "Mark all shown"
+msgstr "Mark all shown"
+
+msgid "Leave selection"
+msgstr "Leave selection"
+
+msgid "This box"
+msgstr "This box"
+
+msgid "not matched"
+msgstr "not matched"
+
+msgid "Request a missing season"
+msgstr "Request a missing season"
+
+msgid "Request season %d"
+msgstr "Request season %d"
+
+msgid "Request a season"
+msgstr "Request a season"
+
+msgid "A download starts on another server."
+msgstr "A download starts on another server."
+
+msgid "Available"
+msgstr "Available"
+
+msgid "Already requested"
+msgstr "Already requested"
+
+msgid "Watched status ..."
+msgstr "Watched status ..."
+
+msgid "Organise ..."
+msgstr "Organise ..."
+
+msgid "Find and filter ..."
+msgstr "Find and filter ..."
+
+msgid "DreamHub ..."
+msgstr "DreamHub ..."
+
+msgid "Mark more as seen ..."
+msgstr "Mark more as seen ..."
+
+msgid "Whole description"
+msgstr "Whole description"
+
+msgid "OK Open on the phone | EXIT Close"
+msgstr "OK Open on the phone | EXIT Close"
+
+msgid "Plan recording"
+msgstr "Plan recording"
+
+msgid "Broadcast %s - %s"
+msgstr "Broadcast %s - %s"
+
+msgid "Previous time group"
+msgstr "Previous time group"
+
+msgid "Next time group"
+msgstr "Next time group"
+
+msgid "Switch the view"
+msgstr "Switch the view"
+
+msgid "Move 1 recording to the trash"
+msgstr "Move 1 recording to the trash"
+
+msgid "On the box: %s"
+msgstr "On the box: %s"
+
+msgid "Why are some actions missing?"
+msgstr "Why are some actions missing?"
+
+msgid "Seen marks and the trash only work for recordings of this box."
+msgstr "Seen marks and the trash only work for recordings of this box."
+
+msgid "Titles of a server are marked too: press OK on them to unmark them, then the actions come back."
+msgstr "Titles of a server are marked too: press OK on them to unmark them, then the actions come back."
+
+msgid "A whole series cannot go to the trash from the TV."
+msgstr "A whole series cannot go to the trash from the TV."
+
+msgid "Unmark it and mark single recordings instead."
+msgstr "Unmark it and mark single recordings instead."
+
+msgid "OK Play | EXIT Back"
+msgstr "OK Play | EXIT Back"
+
+msgid "Seen / not seen"
+msgstr "Seen / not seen"
+
+msgid "%d recordings"
+msgstr "%d recordings"
+
+msgid "Seen"
+msgstr "Seen"
+
+msgid "Not seen"
+msgstr "Not seen"
+
+msgid "Not matched to a film or series"
+msgstr "Not matched to a film or series"
+
+msgid "1 song"
+msgstr "1 song"
+
+msgid "%d songs"
+msgstr "%d songs"
+
+msgid "OK On the phone | EXIT Close"
+msgstr "OK On the phone | EXIT Close"
+
+msgid "Not matched"
+msgstr "Not matched"
+
+msgid "All sources"
+msgstr "All sources"
+
+msgid "Nothing found for \"%s\""
+msgstr "Nothing found for \"%s\""
+
+msgid "Press BLUE to change the search, or EXIT to go back"
+msgstr "Press BLUE to change the search, or EXIT to go back"
+
+msgid "OK Switch on | EXIT Back"
+msgstr "OK Switch on | EXIT Back"
+
+msgid "OK Check again | EXIT Back"
+msgstr "OK Check again | EXIT Back"
+
+msgid "1 recording"
+msgstr "1 recording"
+
+msgid "%d not seen"
+msgstr "%d not seen"
+
+msgid "Nothing here"
+msgstr "Nothing here"
+
+msgid "You can restore it later on the phone."
+msgstr "You can restore it later on the phone."
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "REC"
+msgstr "REC"
+
+msgid "CH+ / CH-: time group"
+msgstr "CH+ / CH-: time group"
+
+msgid "LEFT / RIGHT or CH+ / CH-: time group"
+msgstr "LEFT / RIGHT or CH+ / CH-: time group"
+
+msgid "Mark recordings of this box instead: press OK on a title to unmark it."
+msgstr "Mark recordings of this box instead: press OK on a title to unmark it."
+
+msgid "Unmatched"
+msgstr "Unmatched"
+
+msgid "Later"
+msgstr "Later"
+
+msgid "To the trash"
+msgstr "To the trash"
+
+msgid "Discover"
+msgstr "Discover"
+
+msgid "The request manager is not answering"
+msgstr "The request manager is not answering"
+
+msgid "Check that Seerr is running, then press OK to try again"
+msgstr "Check that Seerr is running, then press OK to try again"
+
+msgid "Trending"
+msgstr "Trending"
+
+msgid "Popular films"
+msgstr "Popular films"
+
+msgid "Popular series"
+msgstr "Popular series"
+
+msgid "Coming soon"
+msgstr "Coming soon"
+
+msgid "My requests"
+msgstr "My requests"
+
+msgid "Requested"
+msgstr "Requested"
+
+msgid "Downloading"
+msgstr "Downloading"
+
+msgid "Partly there"
+msgstr "Partly there"
+
+msgid "Declined"
+msgstr "Declined"
+
+msgid "Not requested"
+msgstr "Not requested"
+
+msgid "GREEN asks for it."
+msgstr "GREEN asks for it."
+
+msgid "Every season is there or asked for already."
+msgstr "Every season is there or asked for already."
+
+msgid "All free seasons"
+msgstr "All free seasons"
+
+msgid "Request"
+msgstr "Request"
+
+msgid "Seasons: %s"
+msgstr "Seasons: %s"
+
+msgid "OK Details | EXIT Back"
+msgstr "OK Details | EXIT Back"
+
+msgid "%d of %d indexed recordings"
+msgstr "%d of %d indexed recordings"
+
+msgid "newest first"
+msgstr "newest first"
+
+msgid "Up to %d recordings, newest first"
+msgstr "Up to %d recordings, newest first"
+
+msgid "The web interface shows all recordings."
+msgstr "The web interface shows all recordings."
+
+msgid "1 title"
+msgstr "1 title"
+
+msgid "Try again"
+msgstr "Try again"
+
+msgid "OK Try again | EXIT Back"
+msgstr "OK Try again | EXIT Back"
+
+msgid "OK Close | EXIT Back"
+msgstr "OK Close | EXIT Back"
+
+msgid "Play; on a title: open"
+msgstr "Play; on a title: open"
+
+msgid "Move; LEFT and RIGHT: the tabs"
+msgstr "Move; LEFT and RIGHT: the tabs"
+
+msgid "Move; UP at the top: the header row"
+msgstr "Move; UP at the top: the header row"
+
+msgid "Actions: from the start, seen, trash"
+msgstr "Actions: from the start, seen, trash"
+
+msgid "Newest first"
+msgstr "Newest first"
+
+msgid "Oldest first"
+msgstr "Oldest first"
+
+msgid "A to Z"
+msgstr "A to Z"
+
+msgid "Z to A"
+msgstr "Z to A"
+
+msgid "Folder"
+msgstr "Folder"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "%d entries"
+msgstr "%d entries"
+
+msgid "1 entry"
+msgstr "1 entry"
+
+msgid "Open a folder; on a recording: play"
+msgstr "Open a folder; on a recording: play"
+
+msgid "Play the recording"
+msgstr "Play the recording"
+
+msgid "One folder up, close"
+msgstr "One folder up, close"
+
+msgid "Actions: from the start, seen, trash, sort"
+msgstr "Actions: from the start, seen, trash, sort"
+
+msgid "Details of the recording"
+msgstr "Details of the recording"
+
+msgid "Loading the folder"
+msgstr "Loading the folder"
+
+msgid "This folder is too deep to open here"
+msgstr "This folder is too deep to open here"
+
+msgid "The preview could not be shown."
+msgstr "The preview could not be shown."
+
+msgid "{day} {month} {year}"
+msgstr "{month} {day}, {year}"
+
+msgid "Open DreamHub on your phone"
+msgstr "Open DreamHub on your phone"
+
+msgid "DreamHub"
+msgstr "DreamHub"
+
+msgid "Checking backend…"
+msgstr "Checking backend…"
+
+msgid "Scan this code with your phone's camera to open DreamHub."
+msgstr "Scan this code with your phone's camera to open DreamHub."
+
+msgid "Close"
+msgstr "Close"
+
+msgid "Backend running (v%s)\nThis plugin is v%s — versions differ, some things may not match."
+msgstr "Backend running (v%s)\nThis plugin is v%s — versions differ, some things may not match."
+
+msgid "Backend running (v%s)"
+msgstr "Backend running (v%s)"
+
+msgid "Backend not reachable on this box.\nIs DreamHub installed and running?"
+msgstr "Backend not reachable on this box.\nIs DreamHub installed and running?"
+
+msgid "DreamHub Settings"
+msgstr "DreamHub Settings"
+
+msgid "Edit Netcast sources"
+msgstr "Edit Netcast sources"
+
+msgid "Change box settings from DreamHub"
+msgstr "Change box settings from DreamHub"
+
+msgid "Port, main menu entry and the switches of DreamHub"
+msgstr "Port, main menu entry and the switches of DreamHub"
+
+msgid "The settings could not be saved: %s"
+msgstr "The settings could not be saved: %s"
+
+msgid "Show DreamHub in the main menu"
+msgstr "Show DreamHub in the main menu"
+
+msgid "The main menu entry changes the next time the main menu opens, enigma2 needs no restart. DreamHub stays in the plugin list."
+msgstr "The main menu entry changes the next time the main menu opens, enigma2 needs no restart. DreamHub stays in the plugin list."
+
+msgid "Backend port"
+msgstr "Backend port"
+
+msgid "Save"
+msgstr "Save"
+
+msgid "Change the DreamHub port to %d?\n\nDreamHub restarts for a few seconds. Browsers and bookmarks need the new address (http://<box>:%d)."
+msgstr "Change the DreamHub port to %d?\n\nDreamHub restarts for a few seconds. Browsers and bookmarks need the new address (http://<box>:%d)."
+
+msgid "The port could not be saved: %s"
+msgstr "The port could not be saved: %s"
+
+msgid "Or open this address in a browser:\n%s"
+msgstr "Or open this address in a browser:\n%s"
+
+msgid "No address a phone can use was found.\nConnect the box to your home network and open this screen again."
+msgstr "No address a phone can use was found.\nConnect the box to your home network and open this screen again."
+
+msgid "The port DreamHub listens on (%d to %d). Changing it restarts DreamHub for a few seconds."
+msgstr "The port DreamHub listens on (%d to %d). Changing it restarts DreamHub for a few seconds."
+
+msgid "The port must be between %d and %d."
+msgstr "The port must be between %d and %d."
+
+msgid "%s wants to connect to this TV."
+msgstr "%s wants to connect to this TV."
+
+msgid "A few questions set up this TV. Nothing is saved before the summary."
+msgstr "A few questions set up this TV. Nothing is saved before the summary."
+
+msgid "A phone"
+msgstr "A phone"
+
+msgid "Allow"
+msgstr "Allow"
+
+msgid "Allow this phone?"
+msgstr "Allow this phone?"
+
+msgid "Connect a phone"
+msgstr "Connect a phone"
+
+msgid "Deny"
+msgstr "Deny"
+
+msgid "Don't show again"
+msgstr "Don't show again"
+
+msgid "Films first"
+msgstr "Films first"
+
+msgid "Keep it as it is"
+msgstr "Keep it as it is"
+
+msgid "Large text: off"
+msgstr "Large text: off"
+
+msgid "Large text: off (OK switches)"
+msgstr "Large text: off (OK switches)"
+
+msgid "Large text: on"
+msgstr "Large text: on"
+
+msgid "Large text: on (OK switches)"
+msgstr "Large text: on (OK switches)"
+
+msgid "PIN of the profile"
+msgstr "PIN of the profile"
+
+msgid "Pick a start layout. You can change it on the phone any time."
+msgstr "Pick a start layout. You can change it on the phone any time."
+
+msgid "Profile on the TV: %s"
+msgstr "Profile on the TV: %s"
+
+msgid "Profile on this TV"
+msgstr "Profile on this TV"
+
+msgid "Recordings first"
+msgstr "Recordings first"
+
+msgid "Scan a code with your phone to open DreamHub there. The TV asks before the phone is signed in."
+msgstr "Scan a code with your phone to open DreamHub there. The TV asks before the phone is signed in."
+
+msgid "Scan the code with your phone's camera, then enter this code if it asks:"
+msgstr "Scan the code with your phone's camera, then enter this code if it asks:"
+
+msgid "Series first"
+msgstr "Series first"
+
+msgid "Set up now"
+msgstr "Set up now"
+
+msgid "Set up this TV again"
+msgstr "Set up this TV again"
+
+msgid "Show the code"
+msgstr "Show the code"
+
+msgid "Skip"
+msgstr "Skip"
+
+msgid "Start page: %s"
+msgstr "Start page: %s"
+
+msgid "Summary"
+msgstr "Summary"
+
+msgid "The phone could not be connected."
+msgstr "The phone could not be connected."
+
+msgid "The phone is connected."
+msgstr "The phone is connected."
+
+msgid "The picture could not be loaded. Open DreamHub on your phone, then enter this code:"
+msgstr "The picture could not be loaded. Open DreamHub on your phone, then enter this code:"
+
+msgid "The setup could not be prepared."
+msgstr "The setup could not be prepared."
+
+msgid "The setup could not be saved."
+msgstr "The setup could not be saved."
+
+msgid "This will change:"
+msgstr "This will change:"
+
+msgid "What should the start page offer first?"
+msgstr "What should the start page offer first?"
+
+msgid "Whose library and watch list does this TV show?"
+msgstr "Whose library and watch list does this TV show?"
+
+msgid "This code has run out."
+msgstr "This code has run out."
+
+msgid "Press OK for a new code."
+msgstr "Press OK for a new code."

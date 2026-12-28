@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="cover">
+  <widget name="cover" position="$COVER_COVER_X,$COVER_COVER_Y" size="$COVER_COVER_W,$COVER_COVER_H" alphatest="blend" scale="1" zPosition="3"/>
+</block>

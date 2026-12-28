@@ -1,0 +1,11 @@
+#EXTM3U url-tvg="http://192.168.1.10:8765/feeds/abc/epg.xml"
+#EXTINF:-1 tvg-id="main_1_0_19_132F_3EF_1_C00000_0_0_0_" tvg-name="Das Erste HD" tvg-logo="http://192.168.1.10:8765/feeds/abc/picon/das-erste.png" tvg-chno="1" group-title="Favoriten",Das Erste HD
+http://192.168.1.55:8001/1:0:19:132F:3EF:1:C00000:0:0:0:
+#EXTINF:-1 tvg-id="main_1_0_19_2B66_3F3_1_C00000_0_0_0_" tvg-name="ZDF 'HD' & Müller" tvg-chno="2" group-title="Favoriten",ZDF "HD" & Müller
+http://192.168.1.55:8001/1:0:19:2B66:3F3:1:C00000:0:0:0:
+#EXTINF:-1 tvg-id="main_1_0_19_132F_3EF_1_C00000_0_0_0_" tvg-name="Das Erste HD" tvg-logo="http://192.168.1.10:8765/feeds/abc/picon/das-erste.png" tvg-chno="1" group-title="Vollständig <alle>",Das Erste HD
+http://192.168.1.55:8001/1:0:19:132F:3EF:1:C00000:0:0:0:
+#EXTINF:-1 tvg-id="nl" tvg-name="Zeile eins" group-title="Neu",Zeile eins
+http://x/y #EXTINF:evil
+#EXTINF:-1 tvg-id="main_1_0_2_6F94_44D_1_C00000_0_0_0_" tvg-name="Deutschlandfunk" tvg-chno="3" group-title="Favourites (Radio)" radio="true",Deutschlandfunk
+http://192.168.1.55:8001/1:0:2:6F94:44D:1:C00000:0:0:0:

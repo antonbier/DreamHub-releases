@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Widgets every TV screen has: the key bar of the mock (a band, four rounded colour squares and the four key labels, all the plugin's own widgets) and the line that tells what the screen is doing.
+     Colours are written $name: the named colours of the skin when it has them, hex otherwise. -->
+<block name="common">
+  <eLabel position="0,$KEYBAR_BAND_Y" size="$W,$KEYBAR_H" backgroundColor="$COL_BAR" zPosition="5"/>
+  <widget name="keysq_red" position="$KEYSQ_X0,$KEYSQ_Y" size="$KEYSQ,$KEYSQ" backgroundColor="$COL_KEYSQ_RED" cornerRadius="$KEYSQ_RADIUS" zPosition="6"/>
+  <widget name="keysq_green" position="$KEYSQ_X1,$KEYSQ_Y" size="$KEYSQ,$KEYSQ" backgroundColor="$COL_KEYSQ_GREEN" cornerRadius="$KEYSQ_RADIUS" zPosition="6"/>
+  <widget name="keysq_yellow" position="$KEYSQ_X2,$KEYSQ_Y" size="$KEYSQ,$KEYSQ" backgroundColor="$COL_KEYSQ_YELLOW" cornerRadius="$KEYSQ_RADIUS" zPosition="6"/>
+  <widget name="keysq_blue" position="$KEYSQ_X3,$KEYSQ_Y" size="$KEYSQ,$KEYSQ" backgroundColor="$COL_KEYSQ_BLUE" cornerRadius="$KEYSQ_RADIUS" zPosition="6"/>
+  <widget name="key_red" position="$KEYLBL_X0,$KEYLBL_Y" size="$KEYLBL_W,$KEYLBL_H" font="Regular;$KEYLBL_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="7"/>
+  <widget name="key_green" position="$KEYLBL_X1,$KEYLBL_Y" size="$KEYLBL_W,$KEYLBL_H" font="Regular;$KEYLBL_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="7"/>
+  <widget name="key_yellow" position="$KEYLBL_X2,$KEYLBL_Y" size="$KEYLBL_W,$KEYLBL_H" font="Regular;$KEYLBL_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="7"/>
+  <widget name="key_hint" position="$KEYHINT_X,$KEYLBL_Y" size="$KEYHINT_W,$KEYLBL_H" font="Regular;$KEYHINT_FONT" halign="right" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="7"/>
+  <widget name="key_blue" position="$KEYLBL_X3,$KEYLBL_Y" size="$KEYLBL_BLUE_W,$KEYLBL_H" font="Regular;$KEYLBL_FONT" halign="left" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="7"/>
+  <widget name="status" position="$COMMON_STATUS_X,$COMMON_STATUS_Y" size="$COMMON_STATUS_W,$COMMON_STATUS_H" font="Regular;$COMMON_STATUS_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+</block>

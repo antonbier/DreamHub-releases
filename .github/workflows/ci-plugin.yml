@@ -1,0 +1,32 @@
+name: CI plugin
+
+# The Enigma2 plugin's Python tests (about 15 seconds; the ones that need the
+# box's own Components/config.py skip themselves) and the gettext catalogues.
+# Only when the plugin changed (docs/CI_MINUTES.md).
+
+on:
+  push:
+    branches: [main]
+    paths: ["enigma2-plugin/**", ".github/workflows/ci-plugin.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["enigma2-plugin/**", ".github/workflows/ci-plugin.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-plugin-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plugin:
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Tests
+        run: python3 -m unittest discover -s enigma2-plugin/tests
+      - name: Check the gettext catalogues
+        run: |
+          # msgfmt is not on GitHub's runner image
+          sudo apt-get update -qq && sudo apt-get install -y -qq gettext
+          find enigma2-plugin -name '*.po' -print0 | xargs -0 -n1 sh -c 'msgfmt -c -o /dev/null "$0"'

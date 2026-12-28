@@ -1,0 +1,21 @@
+Package: dreamhub-server
+Version: @VERSION@
+Section: web
+Priority: optional
+Architecture: @ARCH@
+Depends: ffmpeg, ca-certificates
+Conflicts: dreamhub
+Replaces: dreamhub
+Provides: dreamhub (= @VERSION@)
+X-DreamHub-Category: self
+Maintainer: DreamHub <antonbier@users.noreply.github.com>
+Homepage: https://github.com/antonbier/DreamHub-releases
+Description: DreamHub on a server or Raspberry Pi, controlling a Dreambox
+ The web app for Dreambox receivers, installed on a machine in your network
+ (a Raspberry Pi, a mini PC, a home server) instead of on the box itself.
+ It talks to the box's WebControl; set the box's address with
+ `dreamhub-setup`.
+ .
+ What needs DreamHub on the box itself is not available this way: renaming,
+ moving and deleting recordings, the box's picon folders, its services and
+ Docker apps. Install the package `dreamhub` on the box for those.

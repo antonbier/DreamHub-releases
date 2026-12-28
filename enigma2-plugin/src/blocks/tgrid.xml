@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- *Heute Abend* as a grid: a card per broadcast, four to a row. One native grid list (the cards were a pool of 16 with about 80 widgets, and
+     every widget costs about 9 ms when the screen opens); the list draws its own ring (ring_tonight.png) and scrolls. -->
+<block name="tgrid">
+  <widget source="tgrid" render="Listbox" position="$TGRID_TGRID_X,$TGRID_TGRID_Y" size="$TGRID_TGRID_W,$TGRID_TGRID_H" mode="grid" margin="0,0" scrollbarMode="showNever" transparent="1" selectionPixmap="$PLUGIN_DIR/ring_tonight.png">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryPixmapAlphaTest(pos=($TGRID_TGRID_E2_POS_X, $TGRID_TGRID_E2_POS_Y), size=($TGRID_TGRID_E2_SIZE_W, $TGRID_TGRID_E2_SIZE_H), png=2),
+      MultiContentEntryText(pos=($TGRID_TGRID_E3_POS_X, $TGRID_TGRID_E3_POS_Y), size=($TGRID_TGRID_E3_SIZE_W, $TGRID_TGRID_E3_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0, color=$COLX_WHITE),
+      MultiContentEntryText(pos=($TGRID_TGRID_E4_POS_X, $TGRID_TGRID_E4_POS_Y), size=($TGRID_TGRID_E4_SIZE_W, $TGRID_TGRID_E4_SIZE_H), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP|RT_WRAP, text=1, color=$COLX_MUTED, color_sel=$COLX_WHITE)
+      ],
+     "fonts": [gFont("Bold", $TGRID_TGRID_FONT1), gFont("Regular", $TGRID_TGRID_FONT2)], "itemWidth": $TGRID_TGRID_ITEM_W, "itemHeight": $TGRID_TGRID_ITEM_H}
+    </convert>
+  </widget>
+</block>

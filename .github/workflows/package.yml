@@ -1,0 +1,54 @@
+name: Package
+
+# The .debs (arm64, armhf) and the clickable demo packages, as workflow
+# artifacts. They used to be built on every push; now only when something that
+# goes into them changed, on a release tag and on demand (docs/CI_MINUTES.md).
+# That the box builds compile is checked on every backend change by ci-backend.yml.
+
+on:
+  push:
+    branches: [main]
+    paths: ["packaging/**", "enigma2-plugin/**", ".github/workflows/package.yml"]
+    tags: ["v*"]
+  workflow_dispatch:
+
+concurrency:
+  group: package-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  package:
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.27"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      # The web UI is embedded in the binary (go:embed), so it is built here.
+      - name: Build the web UI
+        working-directory: frontend
+        run: npm ci && npm run build:skip-check
+      - name: Install packaging tools
+        run: sudo apt-get update && sudo apt-get install -y gettext fakeroot
+      - name: Build the .debs (arm64, armhf)
+        run: |
+          ARCH=arm64 sh packaging/build-deb.sh dist
+          ARCH=armhf sh packaging/build-deb.sh dist
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dreamhub-deb
+          path: dist/*.deb
+          retention-days: 3
+      - name: Build the clickable demo packages (mock mode, PC)
+        run: sh packaging/build-mock.sh dist/demo
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dreamhub-demo
+          path: dist/demo/*.zip
+          retention-days: 3

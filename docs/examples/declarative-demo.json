@@ -1,0 +1,151 @@
+{
+  "manifest": 1,
+  "id": "demo-plug",
+  "name": "Demo plug",
+  "hosts": [
+    "plug.lan"
+  ],
+  "sources": [
+    {
+      "id": "power",
+      "http": {
+        "url": "http://plug.lan/status"
+      },
+      "every": 30,
+      "pick": {
+        "on": "$.output",
+        "watts": "$.apower",
+        "name": "$.name",
+        "wifi": "$.wifi"
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "plug_off",
+      "when": {
+        "source": "power",
+        "field": "on",
+        "becomes": false
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "restart",
+      "title": "Restart",
+      "steps": [
+        {
+          "wait": 1
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "title": "Switch off",
+      "steps": [
+        {
+          "wait": 1
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "widgets": [
+    {
+      "type": "status",
+      "label": "State",
+      "source": "power.name",
+      "section": "Plug"
+    },
+    {
+      "type": "value",
+      "label": "Power",
+      "source": "power.watts",
+      "unit": "W",
+      "tile": true,
+      "section": "Plug"
+    },
+    {
+      "type": "meter",
+      "label": "Load",
+      "source": "power.watts",
+      "unit": "W",
+      "min": 0,
+      "max": 200
+    },
+    {
+      "type": "toggle",
+      "label": "Plug",
+      "source": "power.on",
+      "on": "restart",
+      "off": "off",
+      "tile": true
+    },
+    {
+      "type": "buttons",
+      "actions": [
+        "restart",
+        "off"
+      ]
+    },
+    {
+      "type": "action",
+      "label": "Restart",
+      "actions": [
+        "restart"
+      ]
+    },
+    {
+      "type": "list",
+      "label": "All",
+      "source": "power.on"
+    },
+    {
+      "type": "table",
+      "items": [
+        {
+          "label": "Watts",
+          "source": "power.watts"
+        },
+        {
+          "label": "Name",
+          "source": "power.name"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "items": [
+        {
+          "label": "Wi-Fi",
+          "source": "power.wifi"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "source": "power.name"
+    },
+    {
+      "type": "qr",
+      "text": "WIFI:S:guest;T:WPA;P:secret;;"
+    },
+    {
+      "type": "timeline",
+      "label": "Recent"
+    },
+    {
+      "type": "text",
+      "text": "Only when hot",
+      "showIf": {
+        "source": "power.watts",
+        "op": "gt",
+        "value": 150
+      }
+    }
+  ],
+  "description": "Demo of every widget type (schema 4). Needs a plug answering JSON on plug.lan; the values shown are made up."
+}

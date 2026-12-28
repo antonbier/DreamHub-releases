@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="filterbar">
+  <widget name="chips" position="$FILTERBAR_CHIPS_X,$FILTERBAR_CHIPS_Y" size="$FILTERBAR_CHIPS_W,$FILTERBAR_CHIPS_H" font="Regular;$FILTERBAR_CHIPS_FONT" halign="left" valign="center" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+</block>

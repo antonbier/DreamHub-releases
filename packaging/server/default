@@ -1,0 +1,12 @@
+# DreamHub (server): the settings of this installation. `dreamhub-setup` edits
+# this file; after changing it by hand run: systemctl restart dreamhub
+#
+# The Dreambox DreamHub should talk to (its WebControl address):
+#DREAMHUB_WEBCONTROL_URL=http://192.168.1.50
+#
+# Port DreamHub listens on:
+#DREAMHUB_LISTEN_ADDR=:8765
+#
+# Changes to the box (timers, channel lists, ...) stay off until you switch
+# them on — every change still shows a preview first:
+#DREAMHUB_ENABLE_DEVICE_WRITES=1

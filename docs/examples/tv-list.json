@@ -1,0 +1,16 @@
+{
+  "manifest": 1,
+  "id": "shopping-list",
+  "name": "Shopping list",
+  "description": "A list read from a small web service in the home network and shown on the TV.",
+  "hosts": ["nas.lan"],
+  "sources": [
+    {
+      "id": "items",
+      "http": {"url": "http://nas.lan:8080/api/shopping"},
+      "every": 300,
+      "rows": {"items": "$.items", "title": "$.name", "line": "$.note"}
+    }
+  ],
+  "tv": {"title": {"en": "Shopping list", "de": "Einkaufsliste"}, "icon": "list", "block": "list", "source": "items"}
+}

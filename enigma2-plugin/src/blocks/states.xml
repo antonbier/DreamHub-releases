@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="states">
+  <widget name="state_title" position="$STATES_STATE_TITLE_X,$STATES_STATE_TITLE_Y" size="$STATES_STATE_TITLE_W,$STATES_STATE_TITLE_H" font="Bold;$STATES_STATE_TITLE_FONT" halign="center" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget name="state_text" position="$STATES_STATE_TEXT_X,$STATES_STATE_TEXT_Y" size="$STATES_STATE_TEXT_W,$STATES_STATE_TEXT_H" font="Regular;$STATES_STATE_TEXT_FONT" halign="center" valign="top" foregroundColor="$Heading" backgroundColor="$background" transparent="1"/>
+  <!-- the menu bar as the mock (docs/design/tv-mock-2.html, board 1): an opaque band, the logo, rounded pills (the current page filled,
+       the cursor with a white ring: three rounded boxes the screen moves under the labels), the clock; sizes from blocks/layout.py -->
+  <eLabel position="0,0" size="$W,$BAR_H" backgroundColor="$COL_BAR" zPosition="-2"/>
+  <eLabel position="0,$BAR_H" size="$W,$STATES_LBL2_H" backgroundColor="$COL_BAR_LINE" zPosition="-2"/>
+  <widget name="logo" position="$MARGIN,$LOGO_Y" size="$LOGO,$LOGO" alphatest="blend" zPosition="3"/>
+  <widget name="pill_ring" position="$PILL_X0,$PILL_Y" size="$PILL_W,$PILL_H" backgroundColor="$COL_WHITE" cornerRadius="$STATES_PILL_RING_RADIUS" zPosition="-1"/>
+  <widget name="pill_on" position="$PILL_X0,$PILL_Y" size="$PILL_W,$PILL_H" backgroundColor="$COL_ACCENT" cornerRadius="$STATES_PILL_ON_RADIUS" zPosition="1"/>
+  <widget name="pill_dark" position="$PILL_X0,$PILL_Y" size="$PILL_W,$PILL_H" backgroundColor="$COL_CHIP" cornerRadius="$STATES_PILL_DARK_RADIUS" zPosition="1"/>
+  <widget name="pill0" position="$PILL_X0,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill1" position="$PILL_X1,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill2" position="$PILL_X2,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill3" position="$PILL_X3,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill4" position="$PILL_X4,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill5" position="$PILL_X5,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill6" position="$PILL_X6,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget name="pill7" position="$PILL_X7,$PILL_Y" size="$PILL_W,$PILL_H" font="Bold;$PILL_FONT" halign="center" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BACKGROUND" transparent="1" zPosition="3"/>
+  <widget source="global.CurrentTime" render="Label" position="$CLOCK_X,$STATES_GLOBAL_CURRENTTIME_Y" size="$CLOCK_W,$STATES_GLOBAL_CURRENTTIME_H" font="Regular;$STATES_GLOBAL_CURRENTTIME_FONT" halign="right" valign="center" foregroundColor="$foreground" backgroundColor="$COL_BAR" transparent="1" zPosition="3">
+    <convert type="ClockToText">Default</convert>
+  </widget>
+  <widget source="global.CurrentTime" render="Label" position="$CLOCK_X,$STATES_GLOBAL_CURRENTTIME__Y_2" size="$CLOCK_W,$STATES_GLOBAL_CURRENTTIME__H_2" font="Regular;$STATES_GLOBAL_CURRENTTIME_FONT_2" halign="right" valign="center" foregroundColor="$COL_MUTED" backgroundColor="$COL_BAR" transparent="1" zPosition="3">
+    <convert type="ClockToText">Format:%a %d.%m.</convert>
+  </widget>
+</block>

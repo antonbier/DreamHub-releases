@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="DreamHub">
+  <channel id="main_1_0_19_132F_3EF_1_C00000_0_0_0_">
+    <display-name>Das Erste HD</display-name>
+    <display-name>1</display-name>
+    <icon src="http://192.168.1.10:8765/feeds/abc/picon/das-erste.png"/>
+  </channel>
+  <channel id="main_1_0_19_2B66_3F3_1_C00000_0_0_0_">
+    <display-name>ZDF &#34;HD&#34; &amp; Müller</display-name>
+    <display-name>2</display-name>
+  </channel>
+  <channel id="nl">
+    <display-name>Zeile eins</display-name>
+  </channel>
+  <channel id="main_1_0_2_6F94_44D_1_C00000_0_0_0_">
+    <display-name>Deutschlandfunk</display-name>
+    <display-name>3</display-name>
+  </channel>
+  <programme start="20261024233000 +0000" stop="20261025003000 +0000" channel="main_1_0_19_132F_3EF_1_C00000_0_0_0_">
+    <title lang="de">Wetter</title>
+  </programme>
+  <programme start="20261025013000 +0000" stop="20261025023000 +0000" channel="main_1_0_19_132F_3EF_1_C00000_0_0_0_">
+    <title lang="de">Tagesschau &amp; &#34;mehr&#34;</title>
+    <desc lang="de">Nachrichten aus Köln &lt;live&gt;</desc>
+    <category lang="de">News</category>
+  </programme>
+  <programme start="20261025033000 +0000" stop="20261025040000 +0000" channel="main_1_0_19_132F_3EF_1_C00000_0_0_0_">
+    <title>Nach der Lücke</title>
+  </programme>
+  <programme start="20261024233000 +0000" stop="20261025003000 +0000" channel="main_1_0_19_2B66_3F3_1_C00000_0_0_0_">
+    <title lang="de">Nachtmagazin</title>
+  </programme>
+</tv>

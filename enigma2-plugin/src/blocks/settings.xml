@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="settings">
+  <widget name="settings_panel" position="$SETTINGS_PANEL_X,$SETTINGS_PANEL_Y" size="$SETTINGS_PANEL_W,$SETTINGS_PANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget source="settings" render="Listbox" position="$SETTINGS_SETTINGS_X,$SETTINGS_SETTINGS_Y" size="$SETTINGS_SETTINGS_W,$SETTINGS_SETTINGS_H" scrollbarMode="showOnDemand" transparent="1" zPosition="2">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($SETTINGS_SETTINGS_E1_POS_X, 0), size=($SETTINGS_SETTINGS_E1_SIZE_W, $SETTINGS_SETTINGS_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+      MultiContentEntryText(pos=($SETTINGS_SETTINGS_E2_POS_X, 0), size=($SETTINGS_SETTINGS_E2_SIZE_W, $SETTINGS_SETTINGS_E2_SIZE_H), font=1, flags=RT_HALIGN_RIGHT|RT_VALIGN_CENTER, text=1, color=$COLX_HEADING)
+      ],
+     "fonts": [gFont("Regular", $SETTINGS_SETTINGS_FONT1), gFont("Bold", $SETTINGS_SETTINGS_FONT2)], "itemHeight": $SETTINGS_SETTINGS_ITEM_H}
+    </convert>
+  </widget>
+</block>

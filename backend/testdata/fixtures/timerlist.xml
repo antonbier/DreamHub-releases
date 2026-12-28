@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<e2timerlist>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50779</e2eit>
+		<e2name>Hafenallee - S00E8615 - Alte Rechnungen</e2name>
+		<e2description>S00E8615 - Alte Rechnungen</e2description>
+		<e2descriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen.</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793517180</e2timebegin>
+		<e2timeend>1793519580</e2timeend>
+		<e2duration>2400</e2duration>
+		<e2startprepare>1793517160</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Sun Nov  1 08:12:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>0</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50792</e2eit>
+		<e2name>Hafenallee - S00E8616 - Ehrliche Reue?</e2name>
+		<e2description>S00E8616 - Ehrliche Reue?</e2description>
+		<e2descriptionextended>Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Die Reportage folgt einem Team von Tauchern, die.</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793555580</e2timebegin>
+		<e2timeend>1793558280</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793555560</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Sun Nov  1 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>0</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50941</e2eit>
+		<e2name>Hafenallee - S00E8617 - Kleine Delle mit Folgen...</e2name>
+		<e2description>S00E8617 - Kleine Delle mit Folgen...</e2description>
+		<e2descriptionextended>Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse, Lawinen. Als.</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793814780</e2timebegin>
+		<e2timeend>1793817480</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793814760</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Wed Nov  4 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>0</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>0</e2eit>
+		<e2name>Hafenallee - S00E8618 - Ein Wind kommt auf</e2name>
+		<e2description>S00E8618 - Ein Wind kommt auf</e2description>
+		<e2descriptionextended>N/A</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793901180</e2timebegin>
+		<e2timeend>1793903880</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793901160</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Thu Nov  5 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>0</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50770</e2eit>
+		<e2name>Hafenallee - S00E8612 - Ungeheurer Argwohn</e2name>
+		<e2description>S00E8612 - Ungeheurer Argwohn</e2description>
+		<e2descriptionextended>N/A</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793209980</e2timebegin>
+		<e2timeend>1793212680</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793209960</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Wed Oct 28 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>3</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50659</e2eit>
+		<e2name>Hafenallee - S00E8613 - (K)Ein Lebewohl</e2name>
+		<e2description>S00E8613 - (K)Ein Lebewohl</e2description>
+		<e2descriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet.</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793296380</e2timebegin>
+		<e2timeend>1793299080</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793296360</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Thu Oct 29 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>3</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+	<e2timer>
+		<e2servicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2servicereference>
+		<e2servicename>RTL Television</e2servicename>
+		<e2eit>50699</e2eit>
+		<e2name>Hafenallee - S00E8614 - Trugbild</e2name>
+		<e2description>S00E8614 - Trugbild</e2description>
+		<e2descriptionextended>Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein Tagebuch, das ihr Leben verändert. Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das.</e2descriptionextended>
+		<e2disabled>0</e2disabled>
+		<e2timebegin>1793382780</e2timebegin>
+		<e2timeend>1793385480</e2timeend>
+		<e2duration>2700</e2duration>
+		<e2startprepare>1793382760</e2startprepare>
+		<e2justplay>0</e2justplay>
+		<e2afterevent>3</e2afterevent>
+		<e2location>/media/hdd/movie/Hafenallee (1999)/Season 0/</e2location>
+		<e2tags>SerienRecorder</e2tags>
+		<e2logentries>[(1793429674, 15, 'record time changed, start prepare is now: Fri Oct 30 18:52:40 2026')]</e2logentries>
+		<e2filename></e2filename>
+		<e2backoff>0</e2backoff>
+		<e2nextactivation></e2nextactivation>
+		<e2firsttryprepare>True</e2firsttryprepare>
+		<e2state>3</e2state>
+		<e2repeated>0</e2repeated>
+		<e2dontsave>0</e2dontsave>
+		<e2cancled>False</e2cancled>
+		<e2toggledisabled>1</e2toggledisabled>
+		<e2toggledisabledimg>off</e2toggledisabledimg>
+	</e2timer>
+</e2timerlist>

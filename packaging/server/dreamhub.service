@@ -1,0 +1,24 @@
+[Unit]
+Description=DreamHub (server)
+Documentation=https://github.com/antonbier/DreamHub-releases
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+Environment=DREAMHUB_MODE=live
+Environment=DREAMHUB_DATA_DIR=/var/lib/dreamhub
+# Reading only until the owner switches changes on (`dreamhub-setup --writes`
+# writes the line below into /etc/default/dreamhub). The program itself
+# defaults to on, so the server package has to say off here, before the file.
+Environment=DREAMHUB_ENABLE_DEVICE_WRITES=0
+# DREAMHUB_WEBCONTROL_URL (the Dreambox) and the optional switches live here;
+# `dreamhub-setup` writes it.
+EnvironmentFile=-/etc/default/dreamhub
+ExecStart=/usr/bin/dreamhub
+Restart=on-failure
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

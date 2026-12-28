@@ -1,0 +1,60 @@
+name: CI backend
+
+# Vet, the tests and a cross-compile of the box builds. Runs only when the
+# backend (or its own workflow) changed, and a newer push cancels an older run:
+# the free minutes of a private repository are the limit (docs/CI_MINUTES.md).
+# The api and hubs packages run without -race here (that is more than 20 minutes with it);
+# the weekly race.yml does those two.
+
+on:
+  push:
+    branches: [main]
+    paths: ["backend/**", "extensions/**", ".github/workflows/ci-backend.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["backend/**", "extensions/**", ".github/workflows/ci-backend.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-backend-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    # CI_RUNNER (a repository variable) moves the job to a self-hosted runner
+    # (free minutes); without it GitHub's runner is used.
+    runs-on: ${{ vars.CI_RUNNER || 'ubuntu-latest' }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: "1.27"
+      - name: Vet
+        working-directory: backend
+        run: go vet ./...
+      # Measured on GitHub's runner: the hubs package alone took 10 minutes under
+      # -race (2 without); the api package took 2 minutes plain and about ten
+      # with -race on four cores (more on two, not measured). Both run with -race
+      # in the weekly race.yml; here they run plain.
+      - name: Test (with the race detector, all but the api and hubs packages)
+        working-directory: backend
+        run: go test -race -timeout 20m $(go list ./... | grep -v -e '/internal/api$' -e '/internal/hubs$')
+      - name: Test the api and hubs packages
+        working-directory: backend
+        run: go test -timeout 20m ./internal/api/ ./internal/hubs/
+      # The 100,000-item library gate is skipped under -race (its figures mean nothing
+      # there), so it runs here on its own: about a minute.
+      - name: Library scale gate (without the race detector)
+        working-directory: backend
+        run: go test -count=1 -timeout 10m ./internal/library/index/
+      - name: Vet and test the eWeLink extension
+        working-directory: extensions/ewelink
+        run: go vet ./... && go test -race ./...
+      # The box builds (arm64, armhf) must compile; the .debs themselves are
+      # made by package.yml.
+      - name: Cross-compile the box builds
+        working-directory: backend
+        run: |
+          CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -trimpath -o /dev/null ./cmd/dreamhub
+          CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build -trimpath -o /dev/null ./cmd/dreamhub

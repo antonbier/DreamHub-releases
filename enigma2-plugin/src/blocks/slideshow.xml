@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The picture of a slideshow: the whole screen, under everything else; the caption sits above the status line. -->
+<block name="slideshow">
+  <widget name="photo_back" position="0,0" size="$W,$H" backgroundColor="$COL_PHOTO_BACK" zPosition="-1"/>
+  <widget name="photo" position="0,0" size="$W,$H" alphatest="off" scale="1" zPosition="0"/>
+  <widget name="caption" position="$SLIDESHOW_CAPTION_X,$SLIDESHOW_CAPTION_Y" size="$SLIDESHOW_CAPTION_W,$SLIDESHOW_CAPTION_H" font="Bold;$SLIDESHOW_CAPTION_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1" zPosition="3"/>
+</block>

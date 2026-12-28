@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- An extension's month: the heading, the weekday names and six weeks of seven days as one list
+     (the first row is the weekday names), and the chosen day's events right of it. -->
+<block name="month">
+  <widget name="month_panel" position="$MONTH_LPANEL_X,$MONTH_LPANEL_Y" size="$MONTH_LPANEL_W,$MONTH_LPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="side_panel" position="$MONTH_RPANEL_X,$MONTH_RPANEL_Y" size="$MONTH_RPANEL_W,$MONTH_RPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="day_ring" position="$MONTH_WEEKS_X,$MONTH_WEEKS_Y" size="$MONTH_DAY_W,$MONTH_DAY_H" backgroundColor="$COL_ACCENT" cornerRadius="$MONTH_DAY_RADIUS" zPosition="1"/>
+  <widget name="month_title" position="$MONTH_MONTH_TITLE_X,$MONTH_MONTH_TITLE_Y" size="$MONTH_MONTH_TITLE_W,$MONTH_MONTH_TITLE_H" font="Bold;$MONTH_MONTH_TITLE_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget source="weeks" render="Listbox" position="$MONTH_WEEKS_X,$MONTH_WEEKS_Y" size="$MONTH_WEEKS_W,$MONTH_WEEKS_H" scrollbarMode="showNever" transparent="1" zPosition="2">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=(0, 0), size=($MONTH_WEEKS_E1_SIZE_W, $MONTH_WEEKS_E1_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=0),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E2_POS_X, 0), size=($MONTH_WEEKS_E2_SIZE_W, $MONTH_WEEKS_E2_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=1),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E3_POS_X, 0), size=($MONTH_WEEKS_E3_SIZE_W, $MONTH_WEEKS_E3_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=2),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E4_POS_X, 0), size=($MONTH_WEEKS_E4_SIZE_W, $MONTH_WEEKS_E4_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=3),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E5_POS_X, 0), size=($MONTH_WEEKS_E5_SIZE_W, $MONTH_WEEKS_E5_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=4),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E6_POS_X, 0), size=($MONTH_WEEKS_E6_SIZE_W, $MONTH_WEEKS_E6_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=5),
+      MultiContentEntryText(pos=($MONTH_WEEKS_E7_POS_X, 0), size=($MONTH_WEEKS_E7_SIZE_W, $MONTH_WEEKS_E7_SIZE_H), font=0, flags=RT_HALIGN_CENTER|RT_VALIGN_CENTER, text=6)
+      ],
+     "fonts": [gFont("Regular", $MONTH_WEEKS_FONT1)], "itemHeight": $MONTH_WEEKS_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="side_title" position="$MONTH_SIDE_TITLE_X,$MONTH_SIDE_TITLE_Y" size="$MONTH_SIDE_TITLE_W,$MONTH_SIDE_TITLE_H" font="Bold;$MONTH_SIDE_TITLE_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="side_text" position="$MONTH_SIDE_TEXT_X,$MONTH_SIDE_TEXT_Y" size="$MONTH_SIDE_TEXT_W,$MONTH_SIDE_TEXT_H" font="Regular;$MONTH_SIDE_TEXT_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+</block>

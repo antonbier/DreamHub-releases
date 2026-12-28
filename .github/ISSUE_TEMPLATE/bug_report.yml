@@ -1,0 +1,35 @@
+name: Bug report
+description: Something does not work or shows something wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please **remove addresses, passwords and tokens** from anything you paste. A security problem does not belong here: see SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: DreamHub version
+      description: Settings → System & backup → About DreamHub
+    validations:
+      required: true
+  - type: input
+    id: box
+    attributes:
+      label: Box and image
+      description: For example Dreambox One with the Gemini/AIO image, DM920 UHD, a Raspberry Pi with dreamhub-server, the container.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: The steps you took, and where (web, phone, the TV plugin).
+    validations:
+      required: true
+  - type: textarea
+    id: selftest
+    attributes:
+      label: Self-test or log (optional)
+      description: Box admin → Diagnostics → Run self-test, or Services & logs → Logs.
+      render: text

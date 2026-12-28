@@ -1,0 +1,52 @@
+#!/bin/sh
+# postrm handles the tail end of both removal and purge. dpkg calls this
+# with the action as $1 (remove, purge, upgrade, failed-upgrade, ...) —
+# see dpkg-maintscript-helper(1)'s convention.
+set -e
+
+case "$1" in
+    remove)
+        if [ -d /run/systemd/system ]; then
+            systemctl disable dreamhub.service >/dev/null 2>&1 || true
+            systemctl daemon-reload || true
+        fi
+        rm -f /etc/systemd/system/multi-user.target.wants/dreamhub.service \
+              /etc/systemd/system/multi-user.target.wants/dreamhub-docker.service \
+              /etc/systemd/system/multi-user.target.wants/dreamhub-dockerd-helper.service
+        rm -f /etc/avahi/services/dreamhub.service
+        # enigma2 compiles the plugin's .py into .pyo/.pyc next to it at
+        # runtime; dpkg doesn't own those, so the directory stayed behind
+        # and the next enigma2 start would load a launcher with no backend
+        # (found on the box, #22).
+        rm -rf /usr/lib/enigma2/python/Plugins/Extensions/DreamHub
+        rm -f /usr/share/enigma2/*/menu/dreamhub_tv.png /usr/share/enigma2/*/iconstyle_icons/*/menu/dreamhub_tv.png
+        rm -f "/usr/lib/enigma2/python/Plugins/Extensions/EasyMedia/DreamHub TV.plug" "/usr/lib/enigma2/python/Plugins/Extensions/EasyMedia/DreamHub TV.png"
+        # The plugin is gone: a reinstall must load it again, even if its
+        # files are the same as before.
+        rm -f /data/dreamhub/.plugin.sum
+        ;;
+    purge)
+        if [ -d /run/systemd/system ]; then
+            systemctl disable dreamhub.service >/dev/null 2>&1 || true
+            systemctl daemon-reload || true
+        fi
+        rm -f /etc/systemd/system/multi-user.target.wants/dreamhub.service \
+              /etc/systemd/system/multi-user.target.wants/dreamhub-docker.service \
+              /etc/systemd/system/multi-user.target.wants/dreamhub-dockerd-helper.service
+        rm -f /etc/avahi/services/dreamhub.service
+        rm -rf /usr/lib/enigma2/python/Plugins/Extensions/DreamHub
+        rm -f /usr/share/enigma2/*/menu/dreamhub_tv.png /usr/share/enigma2/*/iconstyle_icons/*/menu/dreamhub_tv.png
+        rm -f "/usr/lib/enigma2/python/Plugins/Extensions/EasyMedia/DreamHub TV.plug" "/usr/lib/enigma2/python/Plugins/Extensions/EasyMedia/DreamHub TV.png"
+        # Only a purge (explicit "remove the config/data too") ever
+        # deletes /data/dreamhub — a plain removal keeps it, exactly as
+        # ROADMAP.md's WP9 acceptance criteria ask ("uninstall (data
+        # kept)"), so reinstalling later picks up where the user left off.
+        rm -rf /data/dreamhub /data/dreamhub-docker
+        # The feed postinst adds (same name as the manual suggests for
+        # WebAdmin uploads; a list under another name stays).
+        rm -f /etc/apt/sources.list.d/dreamhub-feed.list /etc/apt/sources.list.d/dreamhub-feed.list.off
+        rm -f /etc/modules-load.d/dreamhub-docker.conf
+        ;;
+esac
+
+exit 0

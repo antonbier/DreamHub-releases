@@ -1,0 +1,3 @@
+Help me build an extension for my DreamHub: {{goal}}
+
+Read the resources dreamhub://docs/building-extensions, dreamhub://docs/extension-spec and dreamhub://catalog first, and dreamhub://facts for what this box is. Decide with me which kind of extension fits (the document explains the options) and say plainly when the answer is "nothing to build". Keep the design small, check it against the rules in the document, and do not claim anything works that you have not been able to test. For a declarative extension (no code, only a manifest) use extension_validate, then extension_dry_run if you may, then extension_propose; a person confirms in DreamHub and enters any secrets themselves. If a tool is not available to this token, say so.

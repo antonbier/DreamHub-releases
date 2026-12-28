@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Apps page: tiles, three to a row, the name and one status line each (sizes from blocks/layout.py: TILE_W, TILE_H, GAP). -->
+<block name="apps">
+  <widget source="apps" render="Listbox" position="$MARGIN,$BODY_TOP" size="$APPS_APPS_W,$APPS_APPS_H" mode="grid" margin="0,0" scrollbarMode="showNever" transparent="1" selectionPixmap="$PLUGIN_DIR/ring_apps.png">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryPixmapAlphaTest(pos=($APPS_APPS_E2_POS_X, $APPS_APPS_E2_POS_Y), size=($APPS_APPS_E2_SIZE_W, $APPS_APPS_E2_SIZE_H), png=4),
+      MultiContentEntryText(pos=($APPS_APPS_E3_POS_X, $APPS_APPS_E3_POS_Y), size=($APPS_APPS_E3_SIZE_W, $APPS_APPS_E3_SIZE_H), font=2, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=3, color=$COLX_ACCENT, color_sel=$COLX_WHITE),
+      MultiContentEntryText(pos=($APPS_APPS_E4_POS_X, $APPS_APPS_E4_POS_Y), size=($APPS_APPS_E4_SIZE_W, $APPS_APPS_E4_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0, color=$COLX_WHITE),
+      MultiContentEntryText(pos=($APPS_APPS_E5_POS_X, $APPS_APPS_E5_POS_Y), size=($APPS_APPS_E5_SIZE_W, $APPS_APPS_E5_SIZE_H), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP|RT_WRAP, text=1, color=$COLX_MUTED, color_sel=$COLX_DFE8FF)
+      ],
+     "fonts": [gFont("Bold", $APPS_APPS_FONT1), gFont("Regular", $APPS_APPS_FONT2), gFont("Bold", $APPS_APPS_FONT3)], "itemWidth": $APPS_APPS_ITEM_W, "itemHeight": $APPS_APPS_ITEM_H}
+    </convert>
+  </widget>
+</block>

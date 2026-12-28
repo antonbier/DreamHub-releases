@@ -1,0 +1,18 @@
+# Secret scanning (gitleaks). Only these named, made-up test values are
+# excepted; a test file is scanned like any other, so a real key pasted into
+# one is found. (Checked 2026-12-23: with this list the whole tree is clean.)
+title = "DreamHub"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "the made-up values the tests use"
+regexTarget = "secret"
+regexes = [
+  '''^k-1234567890$''',            # a TMDB key in the settings and media tests
+  '''^f-1234567890$''',            # a fanart.tv key in the Kodi test
+  '''^sekrit-key-123456$''',       # the settings service test
+  '''^sk-verysecret-ab12$''',      # an AI key in the settings tests
+  '''^dGhlIHNhbXBsZSBub25jZQ==$''', # the sample nonce of RFC 6455 (WebSocket tests)
+]

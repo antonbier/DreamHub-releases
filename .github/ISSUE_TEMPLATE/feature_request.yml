@@ -1,0 +1,15 @@
+name: Idea or feature request
+description: Something you would like to do with DreamHub
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+      description: Tell the goal, not only the button. Keep the ground rules in CONTRIBUTING.md in mind (preview and confirm, home network, no cloud by default).
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today, and what is in the way?

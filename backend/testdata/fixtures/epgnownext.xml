@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<e2eventlist>
+	
+	<e2event>
+		<e2eventid>20427</e2eventid>
+		<e2eventstart>1790231091</e2eventstart>
+		<e2eventduration>2928</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>WaPo Seeblick</e2eventtitle>
+		<e2eventdescription>Gemeinsam mit.</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B70:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>20428</e2eventid>
+		<e2eventstart>1790234019</e2eventstart>
+		<e2eventduration>2708</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Smart7 - Das Quiz mit den sieben Möglichkeiten</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B70:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>35918</e2eventid>
+		<e2eventstart>1790232600</e2eventstart>
+		<e2eventduration>600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Sternenbären - Entdecke den Zauber</e2eventtitle>
+		<e2eventdescription>Gemeinsam mit ihrer.</e2eventdescription>
+		<e2eventdescriptionextended>Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:708F:443:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SUPER RTL</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>35919</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>900</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Sternenbären - Entdecke den Zauber</e2eventtitle>
+		<e2eventdescription>Im Studio.</e2eventdescription>
+		<e2eventdescriptionextended>Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:708F:443:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SUPER RTL</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>12432</e2eventid>
+		<e2eventstart>1790220600</e2eventstart>
+		<e2eventduration>12600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>ARD-Morgenmagazin</e2eventtitle>
+		<e2eventdescription>Moderation: Lena Voss und Jonas Merbold</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:283D:3FB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Das Erste HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>12433</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Tagesschau</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:283D:3FB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Das Erste HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>38841</e2eventid>
+		<e2eventstart>1790220600</e2eventstart>
+		<e2eventduration>12600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>ARD-Morgenmagazin</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B66:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ZDF HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>38842</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>heute Xpress</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B66:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ZDF HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>9300</e2eventid>
+		<e2eventstart>1790230500</e2eventstart>
+		<e2eventduration>2700</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Steppenwald - Die grüne Lunge im Norden in Not</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Deutschland 2021Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins Ausland führt. Die Reportage folgt einem Team von Tauchern.Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Eine junge.Die Doku.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2BA2:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ZDFinfo HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>9301</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>2580</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Inselparadies - Massentourismus und Gesetz</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Frankreich 2024Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie.Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins Ausland führt. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung.Die Doku.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2BA2:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ZDFinfo HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>15473</e2eventid>
+		<e2eventstart>1790230500</e2eventstart>
+		<e2eventduration>2700</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Dorf, Hof, Lecker</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B7A:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>zdf_neo HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>15474</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>2400</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Die Kochrunde</e2eventtitle>
+		<e2eventdescription>Als der Strom ausfällt, beginnt.</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B7A:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>zdf_neo HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>47736</e2eventid>
+		<e2eventstart>1790222400</e2eventstart>
+		<e2eventduration>10800</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Deutschland am Morgen</e2eventtitle>
+		<e2eventdescription>Ein Wettlauf gegen.</e2eventdescription>
+		<e2eventdescriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTL Television</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>47737</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>1800</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Hafenallee</e2eventtitle>
+		<e2eventdescription>Niemand.</e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2EE3:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTL Television</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>60022</e2eventid>
+		<e2eventstart>1790231100</e2eventstart>
+		<e2eventduration>2700</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Wind der Liebe (1710)</e2eventtitle>
+		<e2eventdescription>Deutschland 2013</e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Zwei.Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Die Doku.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2888:40F:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ONE HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>60023</e2eventid>
+		<e2eventstart>1790233800</e2eventstart>
+		<e2eventduration>2100</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Lichter (S01/E10)</e2eventtitle>
+		<e2eventdescription>Der Förster Anton Brandt.</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2888:40F:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ONE HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43351</e2eventid>
+		<e2eventstart>1790220406</e2eventstart>
+		<e2eventduration>16348</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>SAT.1-Frühstücksfernsehen</e2eventtitle>
+		<e2eventdescription>Zwischen Hafenlärm und.
+Infotainment, D 2026
+Die Doku zeigt.</e2eventdescription>
+		<e2eventdescriptionextended>Moderation: Lena Voss und Jonas Merbold</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445C:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SAT.1</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43352</e2eventid>
+		<e2eventstart>1790236754</e2eventstart>
+		<e2eventduration>3497</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Richter Konrad Ahlers</e2eventtitle>
+		<e2eventdescription>Die Reportage.
+Gerichtsshow, D 2007
+Während der.</e2eventdescription>
+		<e2eventdescriptionextended>Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein. Als der Strom ausfällt, beginnt für die Bewohner des.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445C:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SAT.1</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>54616</e2eventid>
+		<e2eventstart>1790231580</e2eventstart>
+		<e2eventduration>1620</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Alpenpanorama</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein. Ein.Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel.Als der.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B8E:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>3sat HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>54617</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>ZIB</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen. Eine junge Fotografin zieht an die.Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um.Zwei Wochen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B8E:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>3sat HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>41849</e2eventid>
+		<e2eventstart>1790232198</e2eventstart>
+		<e2eventduration>1574</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>How We Never Met</e2eventtitle>
+		<e2eventdescription>Zwei Wochen vor der.
+Sitcom, USA 2011
+Während der Ermittlungen taucht ein.
+Niemand ahnt, dass der Bürgermeister.</e2eventdescription>
+		<e2eventdescriptionextended>Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur.
+
+Regie: Tamara Fink
+Drehbuch: Mira Alsfeld
+Komponist: Lena Voss
+Kamera: Tamara Fink
+Schnitt: Hanna Berger
+
+Der Förster
+Eine junge Fotografin.
+Zwischen Hafenlärm und Nebel.
+Zwischen Hafenlärm und Nebel.
+Zwischen Hafenlärm und Nebel müssen.
+Die Doku zeigt Mühen und.
+Der Förster.
+Die Doku zeigt Mühen und.
+Ein Wettlauf gegen.
+Die Reportage folgt.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445D:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ProSieben</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>41850</e2eventid>
+		<e2eventstart>1790233772</e2eventstart>
+		<e2eventduration>1632</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>The Centre</e2eventtitle>
+		<e2eventdescription>Als der Strom.
+Sitcom, USA 2018
+Niemand ahnt, dass.
+Ein Wettlauf gegen die Zeit beginnt:.</e2eventdescription>
+		<e2eventdescriptionextended>Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen. Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen.
+
+Regie: Nora Weiss
+Drehbuch: Ole Lindqvist
+Komponist: Bruno Kessel
+Kamera: Paul Henning
+Schnitt: Karim Dahl
+
+Die Doku.
+Zwischen Hafenlärm und Nebel.
+Während der Ermittlung
+Ein Wettlauf gegen die Zeit.
+Als der Strom.
+Während der Ermittlungen.
+Im Studio treffen sich diesmal.
+Während der Ermittlungen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445D:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ProSieben</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>1972</e2eventid>
+		<e2eventstart>1790230916</e2eventstart>
+		<e2eventduration>3370</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Stier</e2eventtitle>
+		<e2eventdescription>Die Doku zeigt.
+Crime-Serie, USA 2018
+Ein Wettlauf gegen.
+Eine junge Fotografin zieht an die.</e2eventdescription>
+		<e2eventdescriptionextended>Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse, Lawinen. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält. Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der.
+
+Regie: Ilse Brandt
+Drehbuch: Bruno Kessel
+Schnitt: Ole Lindqvist
+
+Der Förster
+Der Förster Anton Brandt glaubt.
+Während der Ermittlungen.
+Gemeinsam mit ihrer.
+Zwischen Hafenlärm und Nebel.
+Die Reportage folgt einem Team.
+Während der Ermittlungen taucht.
+Zwischen Hafenlärm und.
+Gemeinsam mit ihrer.
+Niemand ahnt, dass der.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445E:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>kabel eins</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>1973</e2eventid>
+		<e2eventstart>1790234286</e2eventstart>
+		<e2eventduration>3412</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Stier</e2eventtitle>
+		<e2eventdescription>Die Doku zeigt.
+Crime-Serie, USA 2018
+Niemand ahnt, dass.
+Ein Wettlauf gegen die Zeit beginnt:.</e2eventdescription>
+		<e2eventdescriptionextended>Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse, Lawinen. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen.
+
+Regie: Hanna Berger
+Drehbuch: Hanna Berger
+Schnitt: Hanna Berger
+
+Während.
+Während der Ermittlungen taucht.
+Gemeinsam mit ihrer Schwester.
+Niemand ahnt, dass der.
+Niemand ahnt, dass der.
+Ein Wettlauf gegen die Zeit.
+Die Reportage folgt einem Team.
+Gemeinsam mit ihrer Schwester plant.
+Während der Ermittlungen
+Zwei Wochen vor der Hochzeit.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445E:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>kabel eins</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:308:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DMF</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:308:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DMF</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43881</e2eventid>
+		<e2eventstart>1790232300</e2eventstart>
+		<e2eventduration>3000</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>DCI: Den Tätern auf der Fährte</e2eventtitle>
+		<e2eventdescription>Während der.</e2eventdescription>
+		<e2eventdescriptionextended>Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins Ausland führt. Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein Tagebuch, das.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F1C:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>VOX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43882</e2eventid>
+		<e2eventstart>1790235300</e2eventstart>
+		<e2eventduration>300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>vox nachrichten</e2eventtitle>
+		<e2eventdescription>Gemeinsam.</e2eventdescription>
+		<e2eventdescriptionextended>Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Zwei Wochen vor der Hochzeit steht ein Fremder vor der.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F1C:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>VOX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>37436</e2eventid>
+		<e2eventstart>1790231343</e2eventstart>
+		<e2eventduration>2594</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Grenzwache Nord - Einsatz am Fluss</e2eventtitle>
+		<e2eventdescription>Niemand ahnt, dass der Bürgermeister, der.
+Doku-Serie, USA 2020
+Im Studio treffen.
+Während der Ermittlungen taucht ein Brief.</e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4461:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Pro7 MAXX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>37437</e2eventid>
+		<e2eventstart>1790233937</e2eventstart>
+		<e2eventduration>1777</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Lager Wars</e2eventtitle>
+		<e2eventdescription>Eine junge.
+Doku-Reihe, USA 2013
+Die Reportage folgt.
+Zwei Wochen vor der Hochzeit steht ein.</e2eventdescription>
+		<e2eventdescriptionextended>Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein Tagebuch, das ihr Leben verändert. Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Als der Strom ausfällt.
+
+Schnitt: Felix Arndt</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4461:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Pro7 MAXX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1330:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF III HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1330:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF III HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>64693</e2eventid>
+		<e2eventstart>1790229900</e2eventstart>
+		<e2eventduration>3000</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Stadt Land Kunst</e2eventtitle>
+		<e2eventdescription>Die Reportage folgt einem Team.</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:283E:3FB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>arte HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>64694</e2eventid>
+		<e2eventstart>1790232900</e2eventstart>
+		<e2eventduration>5400</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Schloss Schönbrunn</e2eventtitle>
+		<e2eventdescription>Während der Ermittlungen.</e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:283E:3FB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>arte HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>23370</e2eventid>
+		<e2eventstart>1790232300</e2eventstart>
+		<e2eventduration>4500</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Panoramabilder</e2eventtitle>
+		<e2eventdescription>Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um.</e2eventdescription>
+		<e2eventdescriptionextended>Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß.Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2889:40F:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ARD alpha HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>23371</e2eventid>
+		<e2eventstart>1790236800</e2eventstart>
+		<e2eventduration>1800</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Gartenglück. Alles vom Beet</e2eventtitle>
+		<e2eventdescription>Der Förster Anton Brandt glaubt nicht an Zufälle.</e2eventdescription>
+		<e2eventdescriptionextended>Der Förster Anton.Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält. Niemand ahnt, dass der Bürgermeister, der Bäcker und die.Die Reportage folgt einem.Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte.Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein.Während.Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Die Doku zeigt.Im Studio treffen.Gemeinsam mit ihrer.Ein Wettlauf.Zwischen Hafenlärm und.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2889:40F:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ARD alpha HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>11182</e2eventid>
+		<e2eventstart>1790227800</e2eventstart>
+		<e2eventduration>5100</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Wetterkanal</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B58:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SRF 1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>11183</e2eventid>
+		<e2eventstart>1790232900</e2eventstart>
+		<e2eventduration>2100</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Zu Tisch</e2eventtitle>
+		<e2eventdescription>Eine junge Fotografin</e2eventdescription>
+		<e2eventdescriptionextended>Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein Tagebuch, das ihr Leben verändert. Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der.Deutschland 2025</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B58:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SRF 1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>42092</e2eventid>
+		<e2eventstart>1790231700</e2eventstart>
+		<e2eventduration>1500</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Tagesschau vor 20 Jahren</e2eventtitle>
+		<e2eventdescription>Der Förster.</e2eventdescription>
+		<e2eventdescriptionextended>Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins Ausland führt. Im Studio.Schweiz 2026</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B59:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SRF zwei HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>42093</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>3000</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>SRF bi de Lüt - Bergland Spezial</e2eventtitle>
+		<e2eventdescription>Gemeinsam mit ihrer Schwester plant.</e2eventdescription>
+		<e2eventdescriptionextended>Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Zwischen Hafenlärm und Nebel müssen zwei Rivalen.Schweiz 2019</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B59:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SRF zwei HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>22330</e2eventid>
+		<e2eventstart>1790231580</e2eventstart>
+		<e2eventduration>1620</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Guten Morgen Österreich</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B67:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF2 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>22331</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>561</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>ZIB</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended></e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B67:3F3:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF2 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B5A:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Testkanal 3 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1B5A:3F5:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Testkanal 3 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:33FC:3ED:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF III HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:33FC:3ED:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ORF III HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>10067</e2eventid>
+		<e2eventstart>1790231400</e2eventstart>
+		<e2eventduration>32400</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>phoenix vor ort</e2eventtitle>
+		<e2eventdescription>Zwischen Hafenlärm und Nebel müssen.</e2eventdescription>
+		<e2eventdescriptionextended>Zwischen Hafenlärm und Nebel.Niemand ahnt.Die Reportage.Während der Ermittlungen taucht.Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine.Die Doku zeigt Mühen und Glück.Die Reportage folgt einem Team von Tauchern.Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die.Im Studio treffen sich diesmal Gäste aus Kunst.Eine junge Fotografin zieht an die Küste.Eine junge Fotografin zieht an die Küste und entdeckt.Niemand ahnt, dass der Bürgermeister, der Bäcker und.Der Förster Anton Brandt glaubt nicht an Zufälle.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:285B:401:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>phoenix HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>10068</e2eventid>
+		<e2eventstart>1790263800</e2eventstart>
+		<e2eventduration>1800</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>phoenix der tag</e2eventtitle>
+		<e2eventdescription>Eine junge.</e2eventdescription>
+		<e2eventdescriptionextended>Eine junge Fotografin zieht.Zwei Wochen.Während der.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:285B:401:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>phoenix HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:33A7:3EB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ATV2 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:33A7:3EB:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ATV2 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>48460</e2eventid>
+		<e2eventstart>1790230800</e2eventstart>
+		<e2eventduration>3300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Fulcrum</e2eventtitle>
+		<e2eventdescription>Als der.</e2eventdescription>
+		<e2eventdescriptionextended>Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F1D:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>NITRO</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>48461</e2eventid>
+		<e2eventstart>1790234100</e2eventstart>
+		<e2eventduration>3300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Fulcrum</e2eventtitle>
+		<e2eventdescription>Zwischen.</e2eventdescription>
+		<e2eventdescriptionextended>Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F1D:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>NITRO</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>39982</e2eventid>
+		<e2eventstart>1790230596</e2eventstart>
+		<e2eventduration>2817</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Enchanted</e2eventtitle>
+		<e2eventdescription>Im Studio.
+Mystery, USA 2019
+Zwei Wochen vor der.</e2eventdescription>
+		<e2eventdescriptionextended>Im Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein. Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das.
+
+Regie: Lena Voss
+Drehbuch: Paul Henning, Lena Voss
+Kamera: Karim Dahl
+Schnitt: Torben Kranz
+
+Der Förster
+Ein Wettlauf gegen die.
+Der Förster Anton Brandt.
+Niemand ahnt, dass der.
+Der Förster Anton Brandt.
+Zwischen Hafenlärm und.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4462:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>sixx</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>39983</e2eventid>
+		<e2eventstart>1790233413</e2eventstart>
+		<e2eventduration>3640</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Wren's Anatomy - Die jungen Ärzte</e2eventtitle>
+		<e2eventdescription>Niemand ahnt, dass.
+Dramedy, USA 2007
+Während der.
+Niemand ahnt, dass der Bürgermeister.</e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine Spur ins Ausland führt. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Eine junge Fotografin zieht an die.
+
+Regie: Jonas Merbold
+Drehbuch: Ilse Brandt, Dora Winter
+Niemand ahnt, dass.
+Komponist: Svenja Roth
+Kamera: Tamara Fink
+Schnitt: Ole Lindqvist, Bruno Kessel
+
+Zwischen.
+Niemand ahnt, dass der Bürgermeister.
+Ein Wettlauf gegen die Zeit.
+Ein Wettlauf gegen die Zeit.
+Die Reportage folgt einem Team.
+Die Reportage folgt einem Team von.
+Die Doku zeigt Mühen und.
+Ein Wettlauf gegen die Zeit beginnt: Bis.
+Der Förster Anton Brandt glaubt.
+Zwei Wochen vor der Hochzeit.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4462:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>sixx</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>12983</e2eventid>
+		<e2eventstart>1790232300</e2eventstart>
+		<e2eventduration>4500</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Zeig mich an!</e2eventtitle>
+		<e2eventdescription>Als der Strom.</e2eventdescription>
+		<e2eventdescriptionextended>Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen. Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:7094:443:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>VOXup</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>12984</e2eventid>
+		<e2eventstart>1790236800</e2eventstart>
+		<e2eventduration>3600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Zeig mich an!</e2eventtitle>
+		<e2eventdescription>Niemand ahnt, dass.</e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:7094:443:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>VOXup</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>48084</e2eventid>
+		<e2eventstart>1790230597</e2eventstart>
+		<e2eventduration>3337</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Richter Konrad Ahlers</e2eventtitle>
+		<e2eventdescription>Der Förster Anton Brandt.
+Gerichtsshow, D 2010
+Die Doku zeigt Mühen.</e2eventdescription>
+		<e2eventdescriptionextended>Der Förster Anton Brandt glaubt nicht an Zufälle – bis er in einer Höhle «das Zeichen» findet, das niemand erklären kann. Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein Tagebuch, das ihr Leben verändert. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4460:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SAT.1 Gold</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>48085</e2eventid>
+		<e2eventstart>1790233934</e2eventstart>
+		<e2eventduration>3315</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Richter Konrad Ahlers</e2eventtitle>
+		<e2eventdescription>Die Reportag
+Gerichtsshow, D 2010
+Eine junge Fotografin</e2eventdescription>
+		<e2eventdescriptionextended>Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Während der Ermittlungen taucht ein Brief auf, der „Größe“ und Maß zugleich verspricht – und eine.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4460:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>SAT.1 Gold</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:33:21:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>TELE 5</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:33:21:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>TELE 5</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:3F:21:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DMAX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:3F:21:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DMAX</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445F:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>WELT</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:445F:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>WELT</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>22939</e2eventid>
+		<e2eventstart>1790222400</e2eventstart>
+		<e2eventduration>10800</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Deutschland am Morgen</e2eventtitle>
+		<e2eventdescription>Ein Wettlauf gegen.</e2eventdescription>
+		<e2eventdescriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Die Doku.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F3A:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ntv</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>22940</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>900</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Nachrichten</e2eventtitle>
+		<e2eventdescription>Nachrichten</e2eventdescription>
+		<e2eventdescriptionextended>Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse, Lawinen. Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F3A:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ntv</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:47:7:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>TLC</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:47:7:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>TLC</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:701:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Disney Channel</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:701:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Disney Channel</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1331:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ServusTV HD Oesterreich</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1331:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>ServusTV HD Oesterreich</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>17817</e2eventid>
+		<e2eventstart>1790230862</e2eventstart>
+		<e2eventduration>3608</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Infomercials</e2eventtitle>
+		<e2eventdescription>Die Reportag
+Live Shopping, D 2026</e2eventdescription>
+		<e2eventdescriptionextended>Die Reportage folgt einem Team von Tauchern, die Wracks vor der Küste vermessen, und fragt, wem das Meer gehört. Der Förster Anton Brandt glaubt.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4465:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>kabel eins Doku</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>17818</e2eventid>
+		<e2eventstart>1790234470</e2eventstart>
+		<e2eventduration>1621</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Pledge Stars - Die Drei vom Leihhaus</e2eventtitle>
+		<e2eventdescription>Ein Wettlauf.
+Dokutainment, USA 2013
+Ein Wettlauf gegen.</e2eventdescription>
+		<e2eventdescriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:4465:453:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>kabel eins Doku</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43484</e2eventid>
+		<e2eventstart>1790232000</e2eventstart>
+		<e2eventduration>3300</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Das Schülergericht</e2eventtitle>
+		<e2eventdescription>Als der.</e2eventdescription>
+		<e2eventdescriptionextended>Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen. Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F30:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTLup</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43485</e2eventid>
+		<e2eventstart>1790235300</e2eventstart>
+		<e2eventduration>3600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Familien im Fokus</e2eventtitle>
+		<e2eventdescription>Zwei Wochen vor der Hochzeit.</e2eventdescription>
+		<e2eventdescriptionextended>Zwei Wochen vor der Hochzeit steht ein Fremder vor der Tür und behauptet, der verschollene Bruder zu sein. Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht, in der alte Geheimnisse ans Licht kommen.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2F30:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTLup</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>17542</e2eventid>
+		<e2eventstart>1790229600</e2eventstart>
+		<e2eventduration>3600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Der Flohmarkttrupp - Das Geld liegt auf dem Dachboden</e2eventtitle>
+		<e2eventdescription>Ein Wettlauf gegen die.</e2eventdescription>
+		<e2eventdescriptionextended>Ein Wettlauf gegen die Zeit beginnt: Bis zum Morgengrauen muss das Rätsel der verschwundenen Glocke gelöst sein. Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2EF4:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTLZWEI</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>17543</e2eventid>
+		<e2eventstart>1790233200</e2eventstart>
+		<e2eventduration>3600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Der Flohmarkttrupp - Das Geld liegt auf dem Dachboden</e2eventtitle>
+		<e2eventdescription>Gemeinsam mit ihrer.</e2eventdescription>
+		<e2eventdescriptionextended>Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Eine junge Fotografin zieht an die Küste und entdeckt in einem verlassenen Leuchtturm ein.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:2EF4:441:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>RTLZWEI</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:30:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>N24 DOKU</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:30:5:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>N24 DOKU</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1332:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DF1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:1332:3EF:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DF1 HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2870:425:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>MDR HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2870:425:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>MDR HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43347</e2eventid>
+		<e2eventstart>1790232300</e2eventstart>
+		<e2eventduration>600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Weißt du eigentlich, wie gern ich dich hab? - Die Abenteuer des kleinen Fuchses</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Niemand ahnt, dass.Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Die Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse, Lawinen. Niemand ahnt, dass der Bürgermeister, der Bäcker und die Lehrerin ein gemeinsames Versprechen verbindet. Im Studio treffen sich diesmal Gäste aus Kunst.Als der.Im Studio treffen sich diesmal Gäste.Zwischen Hafenlärm und Nebel.Die Doku zeigt Mühen und Glück.Eine junge Fotografin zieht an.Zwischen Hafenlärm und Nebel.Ein Wettlauf gegen die Zeit.Regie: Mira Alsfeld, Felix Arndt, Karim DahlDie Doku zeigt Mühen und Glück einer Familie, die ihren Hof auf 2.000 Metern Höhe bewirtschaftet; Schnee, Käse.Ein Wettlauf.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B98:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>KiKA HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>43348</e2eventid>
+		<e2eventstart>1790232900</e2eventstart>
+		<e2eventduration>600</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>Weißt du eigentlich, wie gern ich dich hab? - Die Abenteuer des kleinen Fuchses</e2eventtitle>
+		<e2eventdescription></e2eventdescription>
+		<e2eventdescriptionextended>Eine junge.Gemeinsam mit ihrer Schwester plant Mira ein Fest für „alle, die nie eingeladen wurden“, doch der Sturm macht einen Strich durch die Rechnung. Zwischen Hafenlärm und Nebel müssen zwei Rivalen lernen, einander zu vertrauen, um das Familienunternehmen zu retten. Als der Strom ausfällt, beginnt für die Bewohner des Dorfes eine Nacht.Eine junge.Im Studio treffen sich diesmal Gäste.Während der Ermittlungen taucht.Zwei Wochen vor der Hochzeit.Eine junge Fotografin zieht an.Ein Wettlauf gegen die Zeit.Gemeinsam mit ihrer Schwester.Regie: Paul Henning, Karim Dahl, Karim DahlIm Studio treffen sich diesmal Gäste aus Kunst, Sport und Wissenschaft und erzählen, was sie nachts wach hält.Der Förster.</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:19:2B98:3F2:1:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>KiKA HD</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>4097:0:1:0:0:0:0:0:0:0:rtsp%3a//192.0.2.80/stream1:Teststream</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Teststream</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>4097:0:1:0:0:0:0:0:0:0:rtsp%3a//192.0.2.80/stream1:Teststream</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>Teststream</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:41:7:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DELUXE MUSIC</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>1:0:1:41:7:85:C00000:0:0:0:</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>DELUXE MUSIC</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>4097:0:16:197:4:85:C00000:0:0:0:None</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>None</e2eventservicename>
+	</e2event>
+	
+	<e2event>
+		<e2eventid>None</e2eventid>
+		<e2eventstart>None</e2eventstart>
+		<e2eventduration>None</e2eventduration>
+		<e2eventcurrenttime>1790232752</e2eventcurrenttime>
+		<e2eventtitle>None</e2eventtitle>
+		<e2eventdescription>None</e2eventdescription>
+		<e2eventdescriptionextended>None</e2eventdescriptionextended>
+		<e2eventservicereference>4097:0:16:197:4:85:C00000:0:0:0:None</e2eventservicereference>
+		<e2eventbouquetreference>1:7:1:0:0:0:0:0:0:0:FROM BOUQUET "userbouquet.favourites.tv" ORDER BY bouquet</e2eventbouquetreference>
+		<e2eventservicename>None</e2eventservicename>
+	</e2event>
+	
+</e2eventlist>

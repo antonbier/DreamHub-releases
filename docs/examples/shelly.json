@@ -1,0 +1,141 @@
+{
+  "manifest": 1,
+  "id": "shelly",
+  "name": "Shelly plug",
+  "description": "A Shelly plug or relay of generation 2 or newer (Plus, Pro, Gen3, Gen4), right in the LAN without the cloud: on/off on the TV and in the web, power, voltage, energy. Replace shelly.lan by its address. The device's own password must be off.",
+  "hosts": [
+    "shelly.lan"
+  ],
+  "sources": [
+    {
+      "id": "st",
+      "http": {
+        "method": "GET",
+        "url": "http://shelly.lan/rpc/Switch.GetStatus?id=0"
+      },
+      "every": 15,
+      "pick": {
+        "on": "$.output",
+        "watts": "$.apower",
+        "volts": "$.voltage",
+        "wh": "$.aenergy.total",
+        "temp": "$.temperature.tC"
+      }
+    }
+  ],
+  "actions": [
+    {
+      "id": "set",
+      "title": "Switch the plug",
+      "preview": "Switch the plug: {value}.",
+      "params": {
+        "channel": "0"
+      },
+      "value": {
+        "kind": "switch"
+      },
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/relay/{param:channel}?turn={value}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "title": "Switch on",
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/rpc/Switch.Set?id=0&on=true"
+          }
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "title": "Switch off",
+      "steps": [
+        {
+          "http": {
+            "method": "GET",
+            "url": "http://shelly.lan/rpc/Switch.Set?id=0&on=false"
+          }
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "type": "toggle",
+      "label": "Plug",
+      "source": "st.on",
+      "on": "on",
+      "off": "off",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Power",
+      "source": "st.watts",
+      "unit": "W",
+      "tile": true
+    },
+    {
+      "type": "value",
+      "label": "Voltage",
+      "source": "st.volts",
+      "unit": "V"
+    },
+    {
+      "type": "value",
+      "label": "Energy",
+      "source": "st.wh",
+      "unit": "Wh"
+    },
+    {
+      "type": "value",
+      "label": "Temperature",
+      "source": "st.temp",
+      "unit": "°C"
+    }
+  ],
+  "layout": {
+    "columns": 2
+  },
+  "tv": {
+    "title": {
+      "en": "Shelly plug",
+      "de": "Shelly-Steckdose",
+      "it": "Presa Shelly"
+    },
+    "icon": "power",
+    "block": "switch",
+    "source": "st",
+    "start": true,
+    "switch": {
+      "action": "set",
+      "state": "st.on"
+    },
+    "measures": [
+      {
+        "label": "Power",
+        "source": "st.watts",
+        "unit": "W"
+      },
+      {
+        "label": "Voltage",
+        "source": "st.volts",
+        "unit": "V"
+      },
+      {
+        "label": "Energy",
+        "source": "st.wh",
+        "unit": "Wh"
+      }
+    ]
+  }
+}

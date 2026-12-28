@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<block name="listdetail">
+  <widget name="list_panel" position="$LISTDETAIL_LPANEL_X,$LISTDETAIL_LPANEL_Y" size="$LISTDETAIL_LPANEL_W,$LISTDETAIL_LPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="side_panel" position="$LISTDETAIL_RPANEL_X,$LISTDETAIL_RPANEL_Y" size="$LISTDETAIL_RPANEL_W,$LISTDETAIL_RPANEL_H" backgroundColor="$COL_PANEL" cornerRadius="$PANEL_RADIUS" zPosition="-1"/>
+  <widget name="seasons" position="$LISTDETAIL_SEASONS_X,$LISTDETAIL_SEASONS_Y" size="$LISTDETAIL_SEASONS_W,$LISTDETAIL_SEASONS_H" font="Bold;$LISTDETAIL_SEASONS_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$background" transparent="1"/>
+  <widget source="list" render="Listbox" position="$LISTDETAIL_LIST_X,$LISTDETAIL_LIST_Y" size="$LISTDETAIL_LIST_W,$LISTDETAIL_LIST_H" scrollbarMode="showOnDemand" transparent="1" zPosition="2">
+    <convert type="TemplatedMultiContent">
+    {"template": [
+      MultiContentEntryText(pos=($LISTDETAIL_LIST_E1_POS_X, 0), size=($LISTDETAIL_LIST_E1_SIZE_W, $LISTDETAIL_LIST_E1_SIZE_H), font=0, flags=RT_HALIGN_LEFT|RT_VALIGN_CENTER, text=0),
+      MultiContentEntryText(pos=($LISTDETAIL_LIST_E2_POS_X, $LISTDETAIL_LIST_E2_POS_Y), size=($LISTDETAIL_LIST_E2_SIZE_W, $LISTDETAIL_LIST_E2_SIZE_H), font=1, flags=RT_HALIGN_LEFT|RT_VALIGN_TOP, text=1, color=$COLX_HEADING)
+      ],
+     "fonts": [gFont("Regular", $LISTDETAIL_LIST_FONT1), gFont("Regular", $LISTDETAIL_LIST_FONT2)], "itemHeight": $LISTDETAIL_LIST_ITEM_H}
+    </convert>
+  </widget>
+  <widget name="side_title" position="$LISTDETAIL_SIDE_TITLE_X,$LISTDETAIL_SIDE_TITLE_Y" size="$LISTDETAIL_SIDE_TITLE_W,$LISTDETAIL_SIDE_TITLE_H" font="Bold;$LISTDETAIL_SIDE_TITLE_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+  <widget name="side_text" position="$LISTDETAIL_SIDE_TEXT_X,$LISTDETAIL_SIDE_TEXT_Y" size="$LISTDETAIL_SIDE_TEXT_W,$LISTDETAIL_SIDE_TEXT_H" font="Regular;$LISTDETAIL_SIDE_TEXT_FONT" halign="left" valign="top" foregroundColor="$foreground" backgroundColor="$COL_PANEL" transparent="1" zPosition="2"/>
+</block>

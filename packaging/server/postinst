@@ -1,0 +1,31 @@
+#!/bin/sh
+# DreamHub (server): installs the service. It starts once the Dreambox's
+# address is known (dreamhub-setup), and is restarted on an upgrade when it is.
+set -e
+mkdir -p /var/lib/dreamhub
+chmod 700 /var/lib/dreamhub
+
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload || true
+    systemctl enable dreamhub.service >/dev/null 2>&1 || true
+    if grep -q '^DREAMHUB_WEBCONTROL_URL=' /etc/default/dreamhub 2>/dev/null; then
+        systemctl restart dreamhub.service || true
+        sleep 2
+        systemctl is-active --quiet dreamhub.service || echo "dreamhub: the service did not start; see: journalctl -u dreamhub -n 20"
+        # An install from before the switch existed ran with changes on. It is read-only now until the owner
+        # says so (never switched on silently); say it where the upgrade is read.
+        if ! grep -q '^DREAMHUB_ENABLE_DEVICE_WRITES=' /etc/default/dreamhub 2>/dev/null; then
+            RAW=$(sed -n 's/^DREAMHUB_WEBCONTROL_URL=//p' /etc/default/dreamhub | tail -n 1)
+            ADDR=$RAW
+            # never print a login to the install log: any address with an @ (also quoted or with an upper-case scheme) is hidden
+            case "$RAW" in *@*) ADDR="<box address with its login>" ;; esac
+            echo "dreamhub: changes to the box are OFF (reading only) until you switch them on:"
+            echo "dreamhub:   dreamhub-setup ${ADDR:-<box address>} --writes"
+        fi
+    else
+        echo "dreamhub: installed. Tell it which Dreambox to talk to:"
+        echo "dreamhub:   dreamhub-setup <box address>        e.g. dreamhub-setup 192.168.1.50"
+        echo "dreamhub: then open http://<this machine>:8765 in a browser."
+    fi
+fi
+exit 0

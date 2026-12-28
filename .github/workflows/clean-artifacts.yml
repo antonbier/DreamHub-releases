@@ -1,0 +1,40 @@
+# Frees Actions artifact storage when the quota is full ("Artifact storage quota has been hit").
+# Started by hand only. Default is a dry run: it lists what it would delete and the total size.
+# Delete this file again when it has done its job.
+name: Clean artifacts
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list the artifacts (true) or delete them (false)"
+        type: boolean
+        default: true
+
+permissions:
+  actions: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List and, unless dry run, delete this repository's artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$REPO/actions/artifacts?per_page=100" \
+            --jq '.artifacts[] | [.id, .name, .size_in_bytes, .created_at, .expired] | @tsv' > artifacts.tsv
+          count=$(wc -l < artifacts.tsv)
+          bytes=$(awk -F'\t' '{s+=$3} END {print s+0}' artifacts.tsv)
+          echo "Artifacts: $count, $((bytes / 1048576)) MiB in total"
+          awk -F'\t' '{printf "%s\t%s\t%.1f MiB\t%s\texpired=%s\n", $1, $2, $3/1048576, $4, $5}' artifacts.tsv
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run: nothing deleted."
+            exit 0
+          fi
+          while IFS=$'\t' read -r id _; do
+            gh api -X DELETE "repos/$REPO/actions/artifacts/$id" --silent && echo "deleted $id"
+          done < artifacts.tsv

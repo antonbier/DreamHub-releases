@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Used when the active skin lacks the layouts Title and Big_4Color (MetrixStyleHD, a stub like
+     Default-FHD): the title, the clock drawn by the plugin itself (the key bar is common.xml's). -->
+<block name="fallback">
+  <eLabel position="0,0" size="$W,$FALLBACK_LBL1_H" backgroundColor="$Tile" zPosition="-1"/>
+  <widget name="fb_title" position="$FALLBACK_FB_TITLE_X,$FALLBACK_FB_TITLE_Y" size="$FALLBACK_FB_TITLE_W,$FALLBACK_FB_TITLE_H" font="Bold;$FALLBACK_FB_TITLE_FONT" halign="left" valign="center" foregroundColor="$foreground" backgroundColor="$Tile" transparent="1"/>
+  <widget source="global.CurrentTime" render="Label" position="$FALLBACK_GLOBAL_CURRENTTIME_X,$FALLBACK_GLOBAL_CURRENTTIME_Y" size="$FALLBACK_GLOBAL_CURRENTTIME_W,$FALLBACK_GLOBAL_CURRENTTIME_H" font="Regular;$FALLBACK_GLOBAL_CURRENTTIME_FONT" halign="right" valign="center" foregroundColor="$foreground" backgroundColor="$Tile" transparent="1">
+    <convert type="ClockToText">Default</convert>
+  </widget>
+</block>
