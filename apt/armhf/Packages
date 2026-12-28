@@ -1,30 +1,4 @@
 Package: dreamhub
-Version: 0.12.1
-Architecture: armhf
-Maintainer: DreamHub <antonbier@users.noreply.github.com>
-Installed-Size: 32128
-Depends: ffmpeg
-Filename: ./dreamhub_0.12.1_armhf.deb
-Size: 9776320
-MD5sum: cfc06a54bf83a75923f785c73555ae7f
-SHA1: 6c713801c75353403a1c34ff00f1e825db6f2b19
-SHA256: 39255a9e48cba92a69e413a151f6afd451b2baff017a42531cff20da9d10842f
-Section: web
-Priority: optional
-Homepage: https://github.com/antonbier/DreamHub-releases
-Description: Modern web control for Dreambox receivers running DreamOS
- DreamHub is a Go backend plus web UI that modernizes the native
- WebControl interface of a Dreambox (Enigma2/DreamOS satellite
- receiver): recordings, timers, the TV guide and AI recommendations,
- usable from any browser on the LAN. Runs alongside WebControl on its
- own port (8765) and never modifies it.
- .
- Includes a small Enigma2 launcher plugin: a QR code to open DreamHub
- on a phone and a backend status check, nothing more — everything else
- lives in the web UI.
-X-Dreamhub-Category: self
-
-Package: dreamhub
 Version: 0.13.0
 Architecture: armhf
 Maintainer: DreamHub <antonbier@users.noreply.github.com>
@@ -74,5 +48,31 @@ Description: Modern web control for Dreambox receivers running DreamOS
  Includes a small Enigma2 launcher plugin: a QR code to open DreamHub
  on a phone and a backend status check, nothing more — everything else
  lives in the web UI.
+X-Dreamhub-Category: self
+
+Package: dreamhub
+Version: 0.15.0
+Architecture: armhf
+Maintainer: DreamHub <antonbier@users.noreply.github.com>
+Installed-Size: 44464
+Recommends: ffmpeg
+Filename: ./dreamhub_0.15.0_armhf.deb
+Size: 13993796
+MD5sum: 8472609f60aff9b195d9ad5a2ebf22fd
+SHA1: 9d8d6929731e570117e2b9f2b2d3d510930b0604
+SHA256: b970a45aa1357f3d0734da5f51749ca9e8d209167006492170576c9e274ec354
+Section: web
+Priority: optional
+Homepage: https://github.com/antonbier/DreamHub-releases
+Description: Modern web control for Dreambox receivers running DreamOS
+ DreamHub is a Go backend plus web UI that modernizes the native
+ WebControl interface of a Dreambox (Enigma2/DreamOS satellite
+ receiver): recordings, timers, the TV guide and AI recommendations,
+ usable from any browser on the LAN. Runs alongside WebControl on its
+ own port (8765) and never modifies it.
+ .
+ Includes the Enigma2 plugin: the first start shows a QR code to open
+ DreamHub on a phone, and the library, TV guide, recordings, music and
+ photos can be browsed on the TV with the remote (DreamHub TV).
 X-Dreamhub-Category: self
 
